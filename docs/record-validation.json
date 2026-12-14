@@ -1,0 +1,1977 @@
+{
+  "scope": "All indexed canonical records, their packaged JSON Schema, and resolved governing and source-context links. Source and type counts use the package inventory.",
+  "manifest_sha256": "e8b2e5005005dd5419d4d17e0aa1c0be359ca0ea2dfdfbb1c2b68919db1d6661",
+  "schema_sha256": "07110d35afa65fe293c8599fe4ce0fd3c1524a00f51b8cda622526ee4b1489c6",
+  "jsonschema_version": "4.26.0",
+  "records": 31034,
+  "records_by_kind": {
+    "notice": 2,
+    "unit": 110,
+    "clause": 7768,
+    "definition": 1384,
+    "abbreviation": 31,
+    "standard_reference": 149,
+    "notation": 958,
+    "source_page": 2499,
+    "table": 399,
+    "table_row": 6545,
+    "table_panel": 150,
+    "equation": 870,
+    "figure": 408,
+    "figure_reference": 3,
+    "table_note": 1,
+    "table_reference": 3,
+    "table_group": 16,
+    "planning_source_page": 1076,
+    "planning_table_candidate": 698,
+    "planning_figure_candidate": 789,
+    "planning_provision_candidate": 442,
+    "planning_table": 78,
+    "planning_context_candidate": 73,
+    "planning_appendix": 10,
+    "planning_provision": 118,
+    "planning_figure": 6,
+    "planning_map": 182,
+    "planning_context": 53,
+    "planning_glossary": 1,
+    "map_sheet": 1,
+    "related_source_page": 446,
+    "map_grid_label": 271,
+    "draft_planning_policy": 128,
+    "bengali_rule_locator": 26,
+    "rate_schedule_page": 354,
+    "rate_schedule_item": 4164,
+    "derived_procedure": 10,
+    "numbered_asset_context": 85,
+    "unnumbered_source_schedule": 5,
+    "publication_mark": 1,
+    "math_context": 13,
+    "table_illustration_context": 8,
+    "appendix_source_formula_row": 79,
+    "table_grid_candidate": 257,
+    "source_example_dataset": 364
+  },
+  "record_review_status": {
+    "unreviewed": 19338,
+    "original_region_checked": 732,
+    "source_extraction": 2518,
+    "original_prose_checked": 12,
+    "original_definition_checked": 45,
+    "original_table_checked": 633,
+    "original_row_checked": 3370,
+    "original_formula_checked": 866,
+    "source_grid_candidates_pending": 614,
+    "original_image_region_checked": 38,
+    "original_continuation_locator_checked": 14,
+    "original_panel_sequence_checked": 61,
+    "source_text_extracted": 1482,
+    "original_page_checked": 1,
+    "original_layout_normalized": 751,
+    "original_caption_checked": 9,
+    "original_caption_and_layout_checked": 11,
+    "native_policy_panel_candidate": 128,
+    "source_checked": 1,
+    "independent_use_review_pending": 410
+  },
+  "records_by_source_and_kind": {
+    "bnbc:2020:p01": {
+      "notice": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "unit": {
+        "records": 3,
+        "review_status": {
+          "unreviewed": 3
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 3
+        },
+        "numeric_use": {
+          "prohibited": 3
+        }
+      },
+      "clause": {
+        "records": 31,
+        "review_status": {
+          "unreviewed": 31
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 31
+        },
+        "numeric_use": {
+          "prohibited": 31
+        }
+      },
+      "definition": {
+        "records": 58,
+        "review_status": {
+          "unreviewed": 58
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 58
+        },
+        "numeric_use": {
+          "prohibited": 58
+        }
+      },
+      "abbreviation": {
+        "records": 31,
+        "review_status": {
+          "unreviewed": 31
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 31
+        },
+        "numeric_use": {
+          "prohibited": 31
+        }
+      },
+      "source_page": {
+        "records": 14,
+        "review_status": {
+          "unreviewed": 14
+        },
+        "availability": {
+          "text_present": 14
+        },
+        "numeric_use": {
+          "prohibited": 14
+        }
+      },
+      "publication_mark": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "source_bound_context": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      }
+    },
+    "bnbc:2020:p02": {
+      "unit": {
+        "records": 9,
+        "review_status": {
+          "unreviewed": 9
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 9
+        },
+        "numeric_use": {
+          "prohibited": 9
+        }
+      },
+      "clause": {
+        "records": 188,
+        "review_status": {
+          "unreviewed": 171,
+          "original_region_checked": 17
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 157,
+          "source_checked_provision_boundary": 31
+        },
+        "numeric_use": {
+          "prohibited": 188
+        }
+      },
+      "source_page": {
+        "records": 30,
+        "review_status": {
+          "unreviewed": 30
+        },
+        "availability": {
+          "text_present": 30
+        },
+        "numeric_use": {
+          "prohibited": 30
+        }
+      },
+      "table": {
+        "records": 5,
+        "review_status": {
+          "original_table_checked": 5
+        },
+        "availability": {
+          "source_bound_table_transcription": 5
+        },
+        "numeric_use": {
+          "prohibited": 5
+        }
+      },
+      "table_row": {
+        "records": 44,
+        "review_status": {
+          "original_row_checked": 44
+        },
+        "availability": {
+          "source_bound_table_row": 44
+        },
+        "numeric_use": {
+          "prohibited": 44
+        }
+      },
+      "table_panel": {
+        "records": 10,
+        "review_status": {
+          "original_table_checked": 10
+        },
+        "availability": {
+          "source_bound_table_section": 10
+        },
+        "numeric_use": {
+          "prohibited": 10
+        }
+      },
+      "derived_procedure": {
+        "records": 2,
+        "review_status": {
+          "unreviewed": 2
+        },
+        "availability": {
+          "derived_source_linked": 2
+        },
+        "numeric_use": {
+          "prohibited": 2
+        }
+      },
+      "table_grid_candidate": {
+        "records": 4,
+        "review_status": {
+          "unreviewed": 4
+        },
+        "availability": {
+          "mechanical_grid_candidate": 4
+        },
+        "numeric_use": {
+          "prohibited": 4
+        }
+      }
+    },
+    "bnbc:2020:p03": {
+      "unit": {
+        "records": 10,
+        "review_status": {
+          "unreviewed": 10
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 10
+        },
+        "numeric_use": {
+          "prohibited": 10
+        }
+      },
+      "clause": {
+        "records": 792,
+        "review_status": {
+          "unreviewed": 789,
+          "original_region_checked": 1,
+          "original_prose_checked": 2
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 789,
+          "source_checked_provision_boundary": 3
+        },
+        "numeric_use": {
+          "prohibited": 792
+        }
+      },
+      "definition": {
+        "records": 73,
+        "review_status": {
+          "source_extraction": 73
+        },
+        "availability": {
+          "source_bound_definition_columns": 73
+        },
+        "numeric_use": {
+          "prohibited": 73
+        }
+      },
+      "source_page": {
+        "records": 242,
+        "review_status": {
+          "unreviewed": 242
+        },
+        "availability": {
+          "text_present": 242
+        },
+        "numeric_use": {
+          "prohibited": 242
+        }
+      },
+      "equation": {
+        "records": 2,
+        "review_status": {
+          "original_formula_checked": 2
+        },
+        "availability": {
+          "source_bound_equation_transcription": 2
+        },
+        "numeric_use": {
+          "prohibited": 2
+        }
+      },
+      "figure": {
+        "records": 80,
+        "review_status": {
+          "unreviewed": 58,
+          "original_region_checked": 22
+        },
+        "availability": {
+          "source_image_component_candidate": 52,
+          "context_region_only_requires_crop_review": 6,
+          "source_bound_figure_region": 22
+        },
+        "numeric_use": {
+          "prohibited": 80
+        }
+      },
+      "figure_reference": {
+        "records": 1,
+        "review_status": {
+          "original_region_checked": 1
+        },
+        "availability": {
+          "source_bound_prose_reference": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "table": {
+        "records": 47,
+        "review_status": {
+          "original_table_checked": 41,
+          "unreviewed": 5,
+          "source_grid_candidates_pending": 1
+        },
+        "availability": {
+          "source_bound_table_transcription": 41,
+          "scoped_source_repair_pending_independent_review": 5,
+          "source_grid_candidate": 1
+        },
+        "numeric_use": {
+          "prohibited": 47
+        }
+      },
+      "table_row": {
+        "records": 763,
+        "review_status": {
+          "original_row_checked": 97,
+          "unreviewed": 97,
+          "source_grid_candidates_pending": 569
+        },
+        "availability": {
+          "source_bound_table_row": 194,
+          "source_grid_candidate": 569
+        },
+        "numeric_use": {
+          "prohibited": 763
+        }
+      },
+      "table_note": {
+        "records": 1,
+        "review_status": {
+          "original_region_checked": 1
+        },
+        "availability": {
+          "source_bound_table_note": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "table_panel": {
+        "records": 44,
+        "review_status": {
+          "source_grid_candidates_pending": 44
+        },
+        "availability": {
+          "unspecified": 44
+        },
+        "numeric_use": {
+          "prohibited": 44
+        }
+      },
+      "numbered_asset_context": {
+        "records": 7,
+        "review_status": {
+          "unreviewed": 7
+        },
+        "availability": {
+          "source_bound_context": 7
+        },
+        "numeric_use": {
+          "prohibited": 7
+        }
+      },
+      "table_grid_candidate": {
+        "records": 23,
+        "review_status": {
+          "unreviewed": 23
+        },
+        "availability": {
+          "mechanical_grid_candidate": 23
+        },
+        "numeric_use": {
+          "prohibited": 23
+        }
+      }
+    },
+    "bnbc:2020:p04": {
+      "unit": {
+        "records": 8,
+        "review_status": {
+          "unreviewed": 8
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 8
+        },
+        "numeric_use": {
+          "prohibited": 8
+        }
+      },
+      "clause": {
+        "records": 403,
+        "review_status": {
+          "unreviewed": 402,
+          "original_prose_checked": 1
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 402,
+          "source_checked_provision_boundary": 1
+        },
+        "numeric_use": {
+          "prohibited": 403
+        }
+      },
+      "definition": {
+        "records": 45,
+        "review_status": {
+          "original_definition_checked": 45
+        },
+        "availability": {
+          "source_checked_definition": 45
+        },
+        "numeric_use": {
+          "prohibited": 45
+        }
+      },
+      "source_page": {
+        "records": 102,
+        "review_status": {
+          "unreviewed": 102
+        },
+        "availability": {
+          "text_present": 102
+        },
+        "numeric_use": {
+          "prohibited": 102
+        }
+      },
+      "equation": {
+        "records": 1,
+        "review_status": {
+          "original_formula_checked": 1
+        },
+        "availability": {
+          "source_bound_equation_transcription": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "figure": {
+        "records": 8,
+        "review_status": {
+          "unreviewed": 8
+        },
+        "availability": {
+          "context_region_only_requires_crop_review": 4,
+          "source_image_component_candidate": 4
+        },
+        "numeric_use": {
+          "prohibited": 8
+        }
+      },
+      "table": {
+        "records": 21,
+        "review_status": {
+          "original_table_checked": 21
+        },
+        "availability": {
+          "source_bound_table_transcription": 21
+        },
+        "numeric_use": {
+          "prohibited": 21
+        }
+      },
+      "table_row": {
+        "records": 105,
+        "review_status": {
+          "original_row_checked": 105
+        },
+        "availability": {
+          "source_bound_table_row": 105
+        },
+        "numeric_use": {
+          "prohibited": 105
+        }
+      },
+      "derived_procedure": {
+        "records": 2,
+        "review_status": {
+          "unreviewed": 2
+        },
+        "availability": {
+          "derived_source_linked": 2
+        },
+        "numeric_use": {
+          "prohibited": 2
+        }
+      },
+      "numbered_asset_context": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "source_bound_context": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "table_grid_candidate": {
+        "records": 6,
+        "review_status": {
+          "unreviewed": 6
+        },
+        "availability": {
+          "mechanical_grid_candidate": 6
+        },
+        "numeric_use": {
+          "prohibited": 6
+        }
+      }
+    },
+    "bnbc:2020:p05": {
+      "unit": {
+        "records": 2,
+        "review_status": {
+          "unreviewed": 2
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 2
+        },
+        "numeric_use": {
+          "prohibited": 2
+        }
+      },
+      "clause": {
+        "records": 131,
+        "review_status": {
+          "unreviewed": 131
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 130,
+          "source_bound_standard_reference_index": 1
+        },
+        "numeric_use": {
+          "prohibited": 131
+        }
+      },
+      "definition": {
+        "records": 28,
+        "review_status": {
+          "original_region_checked": 28
+        },
+        "availability": {
+          "source_region_checked_native_definition": 28
+        },
+        "numeric_use": {
+          "prohibited": 28
+        }
+      },
+      "standard_reference": {
+        "records": 122,
+        "review_status": {
+          "source_extraction": 122
+        },
+        "availability": {
+          "reference_list_only": 122
+        },
+        "numeric_use": {
+          "prohibited": 122
+        }
+      },
+      "source_page": {
+        "records": 101,
+        "review_status": {
+          "unreviewed": 101
+        },
+        "availability": {
+          "text_present": 101
+        },
+        "numeric_use": {
+          "prohibited": 101
+        }
+      },
+      "table": {
+        "records": 1,
+        "review_status": {
+          "original_table_checked": 1
+        },
+        "availability": {
+          "source_bound_table_transcription": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "table_row": {
+        "records": 4,
+        "review_status": {
+          "original_row_checked": 4
+        },
+        "availability": {
+          "source_bound_table_row": 4
+        },
+        "numeric_use": {
+          "prohibited": 4
+        }
+      }
+    },
+    "bnbc:2020:p06": {
+      "unit": {
+        "records": 34,
+        "review_status": {
+          "unreviewed": 34
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 34
+        },
+        "numeric_use": {
+          "prohibited": 34
+        }
+      },
+      "clause": {
+        "records": 3751,
+        "review_status": {
+          "unreviewed": 3690,
+          "original_prose_checked": 6,
+          "original_region_checked": 19,
+          "source_extraction": 36
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 3685,
+          "source_checked_provision_boundary": 27,
+          "source_bound_numbered_provisions": 1,
+          "source_bound_numbered_provision": 13,
+          "source_bound_provision_spans": 2,
+          "source_bound_provision_span": 23
+        },
+        "numeric_use": {
+          "prohibited": 3751
+        }
+      },
+      "definition": {
+        "records": 615,
+        "review_status": {
+          "source_extraction": 615
+        },
+        "availability": {
+          "source_bound_definition_columns": 605,
+          "source_bound_definition_with_clarification": 10
+        },
+        "numeric_use": {
+          "prohibited": 615
+        }
+      },
+      "notation": {
+        "records": 958,
+        "review_status": {
+          "source_extraction": 958
+        },
+        "availability": {
+          "source_bound_notation_region": 958
+        },
+        "numeric_use": {
+          "prohibited": 958
+        }
+      },
+      "standard_reference": {
+        "records": 27,
+        "review_status": {
+          "source_extraction": 27
+        },
+        "availability": {
+          "reference_list_only": 27
+        },
+        "numeric_use": {
+          "prohibited": 27
+        }
+      },
+      "source_page": {
+        "records": 1346,
+        "review_status": {
+          "unreviewed": 1346
+        },
+        "availability": {
+          "text_present": 1346
+        },
+        "numeric_use": {
+          "prohibited": 1346
+        }
+      },
+      "equation": {
+        "records": 859,
+        "review_status": {
+          "original_formula_checked": 855,
+          "unreviewed": 4
+        },
+        "availability": {
+          "source_bound_equation_transcription": 853,
+          "scoped_source_repair_pending_independent_review": 5,
+          "source_bound_equation": 1
+        },
+        "numeric_use": {
+          "prohibited": 859
+        }
+      },
+      "figure": {
+        "records": 259,
+        "review_status": {
+          "unreviewed": 192,
+          "original_region_checked": 33,
+          "original_image_region_checked": 34
+        },
+        "availability": {
+          "source_image_component_candidate": 104,
+          "source_bound_figure_region": 67,
+          "context_region_only_requires_crop_review": 79,
+          "source_shared_caption_page_context_unreviewed": 4,
+          "source_bound_context": 5
+        },
+        "numeric_use": {
+          "prohibited": 259
+        }
+      },
+      "figure_reference": {
+        "records": 1,
+        "review_status": {
+          "original_region_checked": 1
+        },
+        "availability": {
+          "source_bound_prose_reference": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "table_reference": {
+        "records": 2,
+        "review_status": {
+          "original_region_checked": 2
+        },
+        "availability": {
+          "source_bound_prose_reference": 2
+        },
+        "numeric_use": {
+          "prohibited": 2
+        }
+      },
+      "table": {
+        "records": 192,
+        "review_status": {
+          "original_table_checked": 186,
+          "unreviewed": 6
+        },
+        "availability": {
+          "source_bound_table_transcription": 186,
+          "scoped_source_repair_pending_independent_review": 6
+        },
+        "numeric_use": {
+          "prohibited": 192
+        }
+      },
+      "table_row": {
+        "records": 1478,
+        "review_status": {
+          "original_row_checked": 1375,
+          "unreviewed": 85,
+          "independent_use_review_pending": 18
+        },
+        "availability": {
+          "source_bound_table_row": 1478
+        },
+        "numeric_use": {
+          "prohibited": 1478
+        }
+      },
+      "table_panel": {
+        "records": 17,
+        "review_status": {
+          "original_table_checked": 17
+        },
+        "availability": {
+          "source_bound_table_section": 17
+        },
+        "numeric_use": {
+          "prohibited": 17
+        }
+      },
+      "table_group": {
+        "records": 16,
+        "review_status": {
+          "unreviewed": 16
+        },
+        "availability": {
+          "source_bound_table_group": 16
+        },
+        "numeric_use": {
+          "prohibited": 16
+        }
+      },
+      "derived_procedure": {
+        "records": 3,
+        "review_status": {
+          "unreviewed": 3
+        },
+        "availability": {
+          "derived_source_linked": 3
+        },
+        "numeric_use": {
+          "prohibited": 3
+        }
+      },
+      "numbered_asset_context": {
+        "records": 63,
+        "review_status": {
+          "unreviewed": 63
+        },
+        "availability": {
+          "source_bound_context": 63
+        },
+        "numeric_use": {
+          "prohibited": 63
+        }
+      },
+      "unnumbered_source_schedule": {
+        "records": 4,
+        "review_status": {
+          "independent_use_review_pending": 3,
+          "unreviewed": 1
+        },
+        "availability": {
+          "source_bound_table_transcription": 3,
+          "source_bound_context": 1
+        },
+        "numeric_use": {
+          "prohibited": 4
+        }
+      },
+      "math_context": {
+        "records": 13,
+        "review_status": {
+          "unreviewed": 13
+        },
+        "availability": {
+          "source_bound_context": 13
+        },
+        "numeric_use": {
+          "prohibited": 13
+        }
+      },
+      "table_illustration_context": {
+        "records": 5,
+        "review_status": {
+          "unreviewed": 5
+        },
+        "availability": {
+          "source_bound_context": 5
+        },
+        "numeric_use": {
+          "prohibited": 5
+        }
+      },
+      "appendix_source_formula_row": {
+        "records": 79,
+        "review_status": {
+          "unreviewed": 79
+        },
+        "availability": {
+          "scoped_transcription": 75,
+          "source_reading_with_unresolved_cells": 4
+        },
+        "numeric_use": {
+          "prohibited": 79
+        }
+      },
+      "table_grid_candidate": {
+        "records": 116,
+        "review_status": {
+          "unreviewed": 116
+        },
+        "availability": {
+          "mechanical_grid_candidate": 116
+        },
+        "numeric_use": {
+          "prohibited": 116
+        }
+      },
+      "source_example_dataset": {
+        "records": 364,
+        "review_status": {
+          "independent_use_review_pending": 364
+        },
+        "availability": {
+          "example_transcription": 364
+        },
+        "numeric_use": {
+          "prohibited": 364
+        }
+      }
+    },
+    "bnbc:2020:p07": {
+      "unit": {
+        "records": 6,
+        "review_status": {
+          "unreviewed": 6
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 6
+        },
+        "numeric_use": {
+          "prohibited": 6
+        }
+      },
+      "clause": {
+        "records": 515,
+        "review_status": {
+          "unreviewed": 515
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 515
+        },
+        "numeric_use": {
+          "prohibited": 515
+        }
+      },
+      "definition": {
+        "records": 46,
+        "review_status": {
+          "original_region_checked": 46
+        },
+        "availability": {
+          "source_region_checked_native_definition": 46
+        },
+        "numeric_use": {
+          "prohibited": 46
+        }
+      },
+      "source_page": {
+        "records": 119,
+        "review_status": {
+          "unreviewed": 119
+        },
+        "availability": {
+          "text_present": 119
+        },
+        "numeric_use": {
+          "prohibited": 119
+        }
+      },
+      "table": {
+        "records": 2,
+        "review_status": {
+          "original_table_checked": 2
+        },
+        "availability": {
+          "source_bound_table_transcription": 2
+        },
+        "numeric_use": {
+          "prohibited": 2
+        }
+      },
+      "table_row": {
+        "records": 29,
+        "review_status": {
+          "original_row_checked": 29
+        },
+        "availability": {
+          "source_bound_table_row": 29
+        },
+        "numeric_use": {
+          "prohibited": 29
+        }
+      },
+      "table_panel": {
+        "records": 5,
+        "review_status": {
+          "original_table_checked": 5
+        },
+        "availability": {
+          "source_bound_table_section": 5
+        },
+        "numeric_use": {
+          "prohibited": 5
+        }
+      },
+      "derived_procedure": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "derived_source_linked": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "table_grid_candidate": {
+        "records": 2,
+        "review_status": {
+          "unreviewed": 2
+        },
+        "availability": {
+          "mechanical_grid_candidate": 2
+        },
+        "numeric_use": {
+          "prohibited": 2
+        }
+      }
+    },
+    "bnbc:2020:p08": {
+      "unit": {
+        "records": 31,
+        "review_status": {
+          "unreviewed": 31
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 31
+        },
+        "numeric_use": {
+          "prohibited": 31
+        }
+      },
+      "clause": {
+        "records": 1620,
+        "review_status": {
+          "unreviewed": 1421,
+          "original_region_checked": 8,
+          "source_extraction": 188,
+          "original_prose_checked": 3
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 1421,
+          "source_checked_provision_boundary": 11,
+          "source_bound_subprovision": 178,
+          "source_bound_provision_span": 10
+        },
+        "numeric_use": {
+          "prohibited": 1620
+        }
+      },
+      "definition": {
+        "records": 387,
+        "review_status": {
+          "original_region_checked": 45,
+          "source_extraction": 342
+        },
+        "availability": {
+          "source_region_checked_native_definition": 45,
+          "source_bound_definition_columns": 342
+        },
+        "numeric_use": {
+          "prohibited": 387
+        }
+      },
+      "source_page": {
+        "records": 496,
+        "review_status": {
+          "unreviewed": 496
+        },
+        "availability": {
+          "text_present": 496
+        },
+        "numeric_use": {
+          "prohibited": 496
+        }
+      },
+      "equation": {
+        "records": 8,
+        "review_status": {
+          "original_formula_checked": 8
+        },
+        "availability": {
+          "source_bound_equation_transcription": 8
+        },
+        "numeric_use": {
+          "prohibited": 8
+        }
+      },
+      "figure": {
+        "records": 61,
+        "review_status": {
+          "unreviewed": 50,
+          "original_region_checked": 7,
+          "original_image_region_checked": 4
+        },
+        "availability": {
+          "source_image_component_candidate": 25,
+          "source_bound_figure_region": 11,
+          "context_region_only_requires_crop_review": 25
+        },
+        "numeric_use": {
+          "prohibited": 61
+        }
+      },
+      "figure_reference": {
+        "records": 1,
+        "review_status": {
+          "original_region_checked": 1
+        },
+        "availability": {
+          "source_bound_prose_reference": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "table": {
+        "records": 127,
+        "review_status": {
+          "original_table_checked": 125,
+          "original_panel_sequence_checked": 2
+        },
+        "availability": {
+          "source_bound_table_transcription": 125,
+          "source_bound_table_with_continuations": 2
+        },
+        "numeric_use": {
+          "prohibited": 127
+        }
+      },
+      "table_row": {
+        "records": 1737,
+        "review_status": {
+          "original_row_checked": 1678,
+          "original_panel_sequence_checked": 59
+        },
+        "availability": {
+          "source_bound_table_row": 1737
+        },
+        "numeric_use": {
+          "prohibited": 1737
+        }
+      },
+      "table_panel": {
+        "records": 74,
+        "review_status": {
+          "original_table_checked": 60,
+          "original_continuation_locator_checked": 14
+        },
+        "availability": {
+          "source_bound_table_section": 60,
+          "spatial_tokens_only_grid_unresolved": 14
+        },
+        "numeric_use": {
+          "prohibited": 74
+        }
+      },
+      "table_reference": {
+        "records": 1,
+        "review_status": {
+          "original_region_checked": 1
+        },
+        "availability": {
+          "source_bound_prose_reference": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "numbered_asset_context": {
+        "records": 13,
+        "review_status": {
+          "unreviewed": 13
+        },
+        "availability": {
+          "source_bound_context": 13
+        },
+        "numeric_use": {
+          "prohibited": 13
+        }
+      },
+      "table_illustration_context": {
+        "records": 3,
+        "review_status": {
+          "unreviewed": 3
+        },
+        "availability": {
+          "source_bound_context": 3
+        },
+        "numeric_use": {
+          "prohibited": 3
+        }
+      },
+      "table_grid_candidate": {
+        "records": 106,
+        "review_status": {
+          "unreviewed": 106
+        },
+        "availability": {
+          "mechanical_grid_candidate": 106
+        },
+        "numeric_use": {
+          "prohibited": 106
+        }
+      }
+    },
+    "bnbc:2020:p09": {
+      "unit": {
+        "records": 3,
+        "review_status": {
+          "unreviewed": 3
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 3
+        },
+        "numeric_use": {
+          "prohibited": 3
+        }
+      },
+      "clause": {
+        "records": 158,
+        "review_status": {
+          "unreviewed": 158
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 158
+        },
+        "numeric_use": {
+          "prohibited": 158
+        }
+      },
+      "source_page": {
+        "records": 19,
+        "review_status": {
+          "unreviewed": 19
+        },
+        "availability": {
+          "text_present": 19
+        },
+        "numeric_use": {
+          "prohibited": 19
+        }
+      },
+      "derived_procedure": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "derived_source_linked": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "unnumbered_source_schedule": {
+        "records": 1,
+        "review_status": {
+          "independent_use_review_pending": 1
+        },
+        "availability": {
+          "source_bound_table_transcription": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "table_row": {
+        "records": 24,
+        "review_status": {
+          "independent_use_review_pending": 24
+        },
+        "availability": {
+          "source_bound_table_row": 24
+        },
+        "numeric_use": {
+          "prohibited": 24
+        }
+      }
+    },
+    "bnbc:2020:p10": {
+      "unit": {
+        "records": 4,
+        "review_status": {
+          "unreviewed": 4
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 4
+        },
+        "numeric_use": {
+          "prohibited": 4
+        }
+      },
+      "clause": {
+        "records": 179,
+        "review_status": {
+          "unreviewed": 176,
+          "original_region_checked": 3
+        },
+        "availability": {
+          "available_as_unreviewed_locator": 176,
+          "source_checked_provision_boundary": 3
+        },
+        "numeric_use": {
+          "prohibited": 179
+        }
+      },
+      "definition": {
+        "records": 23,
+        "review_status": {
+          "original_region_checked": 23
+        },
+        "availability": {
+          "source_region_checked_native_definition": 23
+        },
+        "numeric_use": {
+          "prohibited": 23
+        }
+      },
+      "source_page": {
+        "records": 27,
+        "review_status": {
+          "unreviewed": 27
+        },
+        "availability": {
+          "text_present": 27
+        },
+        "numeric_use": {
+          "prohibited": 27
+        }
+      },
+      "table": {
+        "records": 4,
+        "review_status": {
+          "original_table_checked": 4
+        },
+        "availability": {
+          "source_bound_table_transcription": 4
+        },
+        "numeric_use": {
+          "prohibited": 4
+        }
+      },
+      "table_row": {
+        "records": 8,
+        "review_status": {
+          "original_row_checked": 8
+        },
+        "availability": {
+          "source_bound_table_row": 8
+        },
+        "numeric_use": {
+          "prohibited": 8
+        }
+      },
+      "numbered_asset_context": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "source_bound_context": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      }
+    },
+    "bnbc:2020:index": {
+      "source_page": {
+        "records": 3,
+        "review_status": {
+          "unreviewed": 3
+        },
+        "availability": {
+          "text_present": 3
+        },
+        "numeric_use": {
+          "prohibited": 3
+        }
+      }
+    },
+    "related-DAP part 1": {
+      "planning_source_page": {
+        "records": 516,
+        "review_status": {
+          "unreviewed": 516
+        },
+        "availability": {
+          "native_layout_candidate": 437,
+          "source_image_required": 66,
+          "original_page_without_body_content": 13
+        },
+        "numeric_use": {
+          "prohibited": 516
+        }
+      },
+      "planning_table_candidate": {
+        "records": 250,
+        "review_status": {
+          "unreviewed": 250
+        },
+        "availability": {
+          "layout_model_candidate": 249,
+          "source_page_required": 1
+        },
+        "numeric_use": {
+          "prohibited": 250
+        }
+      },
+      "planning_figure_candidate": {
+        "records": 403,
+        "review_status": {
+          "unreviewed": 403
+        },
+        "availability": {
+          "layout_model_candidate": 403
+        },
+        "numeric_use": {
+          "prohibited": 403
+        }
+      },
+      "planning_provision_candidate": {
+        "records": 331,
+        "review_status": {
+          "unreviewed": 331
+        },
+        "availability": {
+          "native_section_candidate": 309,
+          "source_bound_policy_context": 1,
+          "native_zone_regions_with_original_schedule": 13,
+          "native_zone_index": 1,
+          "native_section_with_source_bound_continuation": 7
+        },
+        "numeric_use": {
+          "prohibited": 331
+        }
+      },
+      "planning_table": {
+        "records": 55,
+        "review_status": {
+          "unreviewed": 2,
+          "source_extraction": 4,
+          "original_table_checked": 7,
+          "source_text_extracted": 6,
+          "original_layout_normalized": 21,
+          "original_region_checked": 15
+        },
+        "availability": {
+          "source_bound_table_transcription": 9,
+          "source_caption_with_native_grid_and_page_images": 4,
+          "source_bound_facility_schedule": 5,
+          "source_bound_detention_area_schedule": 1,
+          "source_bound_native_table": 21,
+          "source_bound_native_schedule": 12,
+          "source_region_checked": 3
+        },
+        "numeric_use": {
+          "prohibited": 55
+        }
+      },
+      "planning_context_candidate": {
+        "records": 73,
+        "review_status": {
+          "unreviewed": 73
+        },
+        "availability": {
+          "native_subheading_candidate": 71,
+          "native_section_with_source_bound_continuation": 1,
+          "native_section_candidate": 1
+        },
+        "numeric_use": {
+          "prohibited": 73
+        }
+      },
+      "table_row": {
+        "records": 2176,
+        "review_status": {
+          "original_region_checked": 270,
+          "source_text_extracted": 1395,
+          "original_row_checked": 26,
+          "original_table_checked": 134,
+          "original_layout_normalized": 351
+        },
+        "availability": {
+          "source_bound_class_columns": 71,
+          "source_bound_industry_item": 191,
+          "source_bound_item_with_printed_issue": 8,
+          "source_bound_facility_schedule_row": 365,
+          "source_bound_appendix_row": 198,
+          "source_bound_table_row": 84,
+          "source_bound_detention_area_row": 81,
+          "source_bound_road_schedule_row": 751,
+          "source_bound_native_table": 351,
+          "source_bound_table_depth_columns": 76
+        },
+        "numeric_use": {
+          "prohibited": 2176
+        }
+      },
+      "planning_appendix": {
+        "records": 10,
+        "review_status": {
+          "original_region_checked": 3,
+          "source_text_extracted": 5,
+          "unreviewed": 2
+        },
+        "availability": {
+          "source_region_only": 2,
+          "source_bound_figure_region": 1,
+          "source_bound_appendix_schedule": 3,
+          "source_bound_worked_example": 2,
+          "native_section_candidate": 1,
+          "source_bound_table_transcription": 1
+        },
+        "numeric_use": {
+          "prohibited": 10
+        }
+      },
+      "planning_provision": {
+        "records": 33,
+        "review_status": {
+          "original_page_checked": 1,
+          "original_region_checked": 27,
+          "unreviewed": 5
+        },
+        "availability": {
+          "source_checked_pilot_provision": 1,
+          "source_checked_cross_page_provision": 1,
+          "source_region_checked_summary": 7,
+          "source_bound_rule_transcription": 18,
+          "source_bound_rule_text": 1,
+          "source_region_checked": 1,
+          "source_bound_schedule_with_row_lookup": 4
+        },
+        "numeric_use": {
+          "prohibited": 33
+        }
+      },
+      "planning_figure": {
+        "records": 6,
+        "review_status": {
+          "original_region_checked": 6
+        },
+        "availability": {
+          "source_bound_figure_region": 1,
+          "source_region_checked": 5
+        },
+        "numeric_use": {
+          "prohibited": 6
+        }
+      },
+      "planning_map": {
+        "records": 17,
+        "review_status": {
+          "original_region_checked": 16,
+          "unreviewed": 1
+        },
+        "availability": {
+          "source_region_checked": 16,
+          "source_bound_figure_region": 1
+        },
+        "numeric_use": {
+          "prohibited": 17
+        }
+      },
+      "planning_context": {
+        "records": 53,
+        "review_status": {
+          "original_region_checked": 53
+        },
+        "availability": {
+          "source_bound_policy_context": 1,
+          "source_region_checked_summary": 52
+        },
+        "numeric_use": {
+          "prohibited": 53
+        }
+      },
+      "definition": {
+        "records": 17,
+        "review_status": {
+          "unreviewed": 17
+        },
+        "availability": {
+          "native_glossary_region": 17
+        },
+        "numeric_use": {
+          "prohibited": 17
+        }
+      },
+      "planning_glossary": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "native_section_candidate": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "derived_procedure": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "derived_source_linked": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      }
+    },
+    "related-DAP part 2": {
+      "table_row": {
+        "records": 75,
+        "review_status": {
+          "source_text_extracted": 75
+        },
+        "availability": {
+          "source_bound_appendix_row": 75
+        },
+        "numeric_use": {
+          "prohibited": 75
+        }
+      },
+      "planning_table": {
+        "records": 3,
+        "review_status": {
+          "source_text_extracted": 1,
+          "unreviewed": 2
+        },
+        "availability": {
+          "source_bound_appendix_schedule": 1,
+          "source_bound_native_schedule": 2
+        },
+        "numeric_use": {
+          "prohibited": 3
+        }
+      },
+      "planning_map": {
+        "records": 165,
+        "review_status": {
+          "original_caption_checked": 9,
+          "source_extraction": 153,
+          "original_caption_and_layout_checked": 2,
+          "unreviewed": 1
+        },
+        "availability": {
+          "source_bound_figure_region": 10,
+          "source_caption_with_original_map_page": 153,
+          "source_region_checked": 2
+        },
+        "numeric_use": {
+          "prohibited": 165
+        }
+      },
+      "planning_source_page": {
+        "records": 560,
+        "review_status": {
+          "unreviewed": 560
+        },
+        "availability": {
+          "native_layout_candidate": 539,
+          "source_image_required": 4,
+          "original_page_without_body_content": 17
+        },
+        "numeric_use": {
+          "prohibited": 560
+        }
+      },
+      "planning_table_candidate": {
+        "records": 448,
+        "review_status": {
+          "unreviewed": 439,
+          "original_caption_and_layout_checked": 9
+        },
+        "availability": {
+          "layout_model_candidate": 448
+        },
+        "numeric_use": {
+          "prohibited": 448
+        }
+      },
+      "planning_figure_candidate": {
+        "records": 386,
+        "review_status": {
+          "unreviewed": 386
+        },
+        "availability": {
+          "layout_model_candidate": 386
+        },
+        "numeric_use": {
+          "prohibited": 386
+        }
+      },
+      "planning_provision_candidate": {
+        "records": 111,
+        "review_status": {
+          "unreviewed": 111
+        },
+        "availability": {
+          "native_section_candidate": 110,
+          "native_section_with_source_bound_continuation": 1
+        },
+        "numeric_use": {
+          "prohibited": 111
+        }
+      },
+      "planning_provision": {
+        "records": 1,
+        "review_status": {
+          "original_region_checked": 1
+        },
+        "availability": {
+          "visual_transcription": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      }
+    },
+    "related-DAP Map Dhaka": {
+      "map_sheet": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "source_image": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      }
+    },
+    "related-Dhaka Green Index Map": {
+      "related_source_page": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "native_text": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "map_grid_label": {
+        "records": 271,
+        "review_status": {
+          "original_layout_normalized": 271
+        },
+        "availability": {
+          "source_bound_grid_label": 271
+        },
+        "numeric_use": {
+          "prohibited": 271
+        }
+      }
+    },
+    "related-Dhaka Structure Plan": {
+      "related_source_page": {
+        "records": 322,
+        "review_status": {
+          "unreviewed": 322
+        },
+        "availability": {
+          "native_text": 296,
+          "source_image": 26
+        },
+        "numeric_use": {
+          "prohibited": 322
+        }
+      },
+      "draft_planning_policy": {
+        "records": 128,
+        "review_status": {
+          "native_policy_panel_candidate": 128
+        },
+        "availability": {
+          "source_bound_draft_policy": 128
+        },
+        "numeric_use": {
+          "prohibited": 128
+        }
+      }
+    },
+    "related-dhaka-imarat-nirman-bidhimala-2008": {
+      "related_source_page": {
+        "records": 122,
+        "review_status": {
+          "unreviewed": 122
+        },
+        "availability": {
+          "ocr_candidate": 122
+        },
+        "numeric_use": {
+          "prohibited": 122
+        }
+      },
+      "planning_provision": {
+        "records": 84,
+        "review_status": {
+          "source_checked": 1,
+          "original_region_checked": 82,
+          "original_table_checked": 1
+        },
+        "availability": {
+          "visual_transcription": 1,
+          "source_bound_rule_transcription": 82,
+          "source_bound_table_transcription": 1
+        },
+        "numeric_use": {
+          "prohibited": 84
+        }
+      },
+      "definition": {
+        "records": 92,
+        "review_status": {
+          "unreviewed": 92
+        },
+        "availability": {
+          "source_bounded_ocr_candidate": 51,
+          "source_region_only": 41
+        },
+        "numeric_use": {
+          "prohibited": 92
+        }
+      },
+      "bengali_rule_locator": {
+        "records": 26,
+        "review_status": {
+          "unreviewed": 26
+        },
+        "availability": {
+          "source_bounded_ocr_candidate": 26
+        },
+        "numeric_use": {
+          "prohibited": 26
+        }
+      },
+      "planning_table": {
+        "records": 20,
+        "review_status": {
+          "original_table_checked": 14,
+          "original_layout_normalized": 6
+        },
+        "availability": {
+          "source_bound_table_transcription": 14,
+          "source_bound_native_table": 6
+        },
+        "numeric_use": {
+          "prohibited": 20
+        }
+      },
+      "table_row": {
+        "records": 102,
+        "review_status": {
+          "original_layout_normalized": 102
+        },
+        "availability": {
+          "source_bound_table_row": 102
+        },
+        "numeric_use": {
+          "prohibited": 102
+        }
+      }
+    },
+    "related-Map(RS)": {
+      "related_source_page": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "native_text": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      }
+    },
+    "related-PWDSoR2022-Revised-2.3.23-Website": {
+      "rate_schedule_page": {
+        "records": 354,
+        "review_status": {
+          "unreviewed": 354
+        },
+        "availability": {
+          "native_text": 353,
+          "source_image": 1
+        },
+        "numeric_use": {
+          "prohibited": 354
+        }
+      },
+      "notice": {
+        "records": 1,
+        "review_status": {
+          "unreviewed": 1
+        },
+        "availability": {
+          "visual_summary": 1
+        },
+        "numeric_use": {
+          "prohibited": 1
+        }
+      },
+      "rate_schedule_item": {
+        "records": 4164,
+        "review_status": {
+          "unreviewed": 4160,
+          "original_row_checked": 4
+        },
+        "availability": {
+          "source_grid_candidate": 4164
+        },
+        "numeric_use": {
+          "prohibited": 4164
+        }
+      }
+    }
+  },
+  "resolved_links": {
+    "mandatory_evidence": 12709,
+    "printed_governing_links": 2054,
+    "source_context": 2658
+  },
+  "schema_failed_records": 0,
+  "errors": {},
+  "examples": {},
+  "passed": true
+}

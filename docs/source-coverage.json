@@ -1,0 +1,90 @@
+{
+  "policy_version": 3,
+  "policy_sha256": "772149cbdca0f91fd6eaa57754935a0fb05743557be33ffb31180add2b027010",
+  "manifest_sha256": "e8b2e5005005dd5419d4d17e0aa1c0be359ca0ea2dfdfbb1c2b68919db1d6661",
+  "evidence_binding_passed": false,
+  "payload": {
+    "status": "passed",
+    "manifest_sha256": "e8b2e5005005dd5419d4d17e0aa1c0be359ca0ea2dfdfbb1c2b68919db1d6661"
+  },
+  "source_inventory": {
+    "status": "passed",
+    "registered_sources": 19,
+    "packaged_sources": 19,
+    "missing": [],
+    "unexpected": [],
+    "changed": []
+  },
+  "lookup_page_inventory": {
+    "status": "passed",
+    "records": 31034,
+    "pdf_pages_by_source": {
+      "bnbc:2020:index": 3,
+      "bnbc:2020:p01": 14,
+      "bnbc:2020:p02": 30,
+      "bnbc:2020:p03": 242,
+      "bnbc:2020:p04": 102,
+      "bnbc:2020:p09": 19,
+      "bnbc:2020:p05": 101,
+      "bnbc:2020:p06": 1346,
+      "bnbc:2020:p07": 119,
+      "bnbc:2020:p08": 496,
+      "bnbc:2020:p10": 27,
+      "related-DAP part 1": 516,
+      "related-DAP part 2": 560,
+      "related-Dhaka Green Index Map": 1,
+      "related-Dhaka Structure Plan": 322,
+      "related-dhaka-imarat-nirman-bidhimala-2008": 122,
+      "related-Map(RS)": 1,
+      "related-PWDSoR2022-Revised-2.3.23-Website": 354
+    },
+    "standalone_images_by_source": {
+      "related-DAP Map Dhaka": 1
+    }
+  },
+  "static_navigation": {
+    "status": "passed",
+    "md_pages_accessed": 1727,
+    "matched_record_paths_and_ids": 31034,
+    "verified_printed_identifier_pointers": 18676
+  },
+  "gates": {
+    "G01": {
+      "status": "decision_missing"
+    },
+    "G02": {
+      "status": "decision_missing"
+    },
+    "G03": {
+      "status": "decision_missing"
+    },
+    "G04": {
+      "status": "decision_missing"
+    },
+    "G05": {
+      "status": "decision_missing"
+    },
+    "G06": {
+      "status": "decision_missing"
+    },
+    "G07": {
+      "status": "decision_missing"
+    },
+    "G08": {
+      "status": "decision_missing"
+    },
+    "G09": {
+      "status": "decision_missing"
+    },
+    "G10": {
+      "status": "decision_missing"
+    },
+    "G11": {
+      "status": "decision_missing"
+    },
+    "G12": {
+      "status": "decision_missing"
+    }
+  },
+  "scope": "Local package and evidence binding only. Release approval remains with the authorized reviewer."
+}

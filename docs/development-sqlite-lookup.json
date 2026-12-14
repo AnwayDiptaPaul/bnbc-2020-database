@@ -1,0 +1,2838 @@
+{
+  "scope": "public lookup citation and status score; engineering correctness still needs source review",
+  "reader_mode": "warm packaged lookup",
+  "runner": {
+    "platform": "Windows",
+    "machine": "AMD64",
+    "python": "3.12.14"
+  },
+  "latency_scope": "One packaged Python process; each query opens its own lookup connection.",
+  "latency_ms": {
+    "count": 100,
+    "p50": 22.21,
+    "p95": 25.81,
+    "max": 28.56
+  },
+  "holdout_sha256": "28af2b002b5c572ce925d4939001768988ea96679c2a169be0c80f8d1aa60d44",
+  "manifest_sha256": "e8b2e5005005dd5419d4d17e0aa1c0be359ca0ea2dfdfbb1c2b68919db1d6661",
+  "frozen_reader_sha256": "ad3216b14bef851cb4f91c5e3e46dfd2f20ef50c94c91ba6843c6b16376d3403",
+  "scorer_sha256": "5f6adc9f2aeb0e7680fff098268fb130918ee5c2685b3cb7aaa5fe48aa2caa2a",
+  "case_counts_by_part": {
+    "I": 10,
+    "II": 10,
+    "III": 10,
+    "IV": 10,
+    "V": 10,
+    "VI": 10,
+    "VII": 10,
+    "VIII": 10,
+    "IX": 10,
+    "X": 10
+  },
+  "totals": {
+    "pass": 100
+  },
+  "results": [
+    {
+      "case_id": "HO-I-01",
+      "part": "I",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p01:chapter:1:clause:3:clause:2"
+      ],
+      "milliseconds": 26.75,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-I-02",
+      "part": "I",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p01:chapter:1:clause:3:clause:3"
+      ],
+      "milliseconds": 23.03,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-I-03",
+      "part": "I",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p01:chapter:1:clause:3:clause:6"
+      ],
+      "milliseconds": 22.5,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-I-04",
+      "part": "I",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p01:chapter:1:clause:4:clause:1"
+      ],
+      "milliseconds": 22.94,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-I-05",
+      "part": "I",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p01:chapter:1:clause:4:clause:6"
+      ],
+      "milliseconds": 22.05,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-I-06",
+      "part": "I",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p01:chapter:1:clause:5"
+      ],
+      "milliseconds": 22.07,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-I-07",
+      "part": "I",
+      "type": "definition",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:basement"
+      ],
+      "milliseconds": 22.85,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-I-08",
+      "part": "I",
+      "type": "definition",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:conversion"
+      ],
+      "milliseconds": 21.99,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-I-09",
+      "part": "I",
+      "type": "definition",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:height-of-building"
+      ],
+      "milliseconds": 22.08,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-I-10",
+      "part": "I",
+      "type": "definition",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:room-height"
+      ],
+      "milliseconds": 22.18,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-II-01",
+      "part": "II",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p02:chapter:1:clause:9:marker:d:pdf-0004-line-0020"
+      ],
+      "milliseconds": 22.21,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-II-02",
+      "part": "II",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p02:chapter:1:clause:9:marker:f:pdf-0005-line-0002"
+      ],
+      "milliseconds": 21.94,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-II-03",
+      "part": "II",
+      "type": "table",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p02:table:2.2.1:at:pdf-0008-line-0022-char-0000:source-row:006"
+      ],
+      "milliseconds": 22.09,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-II-04",
+      "part": "II",
+      "type": "exact",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p02:chapter:2:clause:21:marker:10:pdf-0010-line-0036"
+      ],
+      "milliseconds": 15.55,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-II-05",
+      "part": "II",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p02:chapter:2:clause:22:marker:5:pdf-0012-line-0024"
+      ],
+      "milliseconds": 22.04,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-II-06",
+      "part": "II",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p02:chapter:3:clause:3.1:marker:j:pdf-0014-line-0023"
+      ],
+      "milliseconds": 22.3,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-II-07",
+      "part": "II",
+      "type": "table",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p02:table:2.3.2:at:pdf-0017-line-0002-char-0000:disposal:4"
+      ],
+      "milliseconds": 22.51,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-II-08",
+      "part": "II",
+      "type": "exact",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p02:chapter:3:clause:3.6.2"
+      ],
+      "milliseconds": 27.97,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-II-09",
+      "part": "II",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p02:chapter:3:clause:3.8.9"
+      ],
+      "milliseconds": 22.35,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-II-10",
+      "part": "II",
+      "type": "procedure",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p02:chapter:3:clause:3.11.3"
+      ],
+      "milliseconds": 22.11,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-III-01",
+      "part": "III",
+      "type": "table",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p03:table:3.1.2:at:pdf-0015-line-0013-char-0000"
+      ],
+      "milliseconds": 22.26,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-III-02",
+      "part": "III",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p03:chapter:1:clause:1.5.4.1"
+      ],
+      "milliseconds": 22.6,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-III-03",
+      "part": "III",
+      "type": "exact",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p03:chapter:1:clause:1.8.2"
+      ],
+      "milliseconds": 15.34,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-III-04",
+      "part": "III",
+      "type": "figure",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p03:figure:3.1.3:at:pdf-0021-line-0007-char-0000"
+      ],
+      "milliseconds": 22.11,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-III-05",
+      "part": "III",
+      "type": "table",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p03:table:3.1.5:at:pdf-0022-line-0008-char-0000"
+      ],
+      "milliseconds": 22.39,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-III-06",
+      "part": "III",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p03:chapter:1:clause:1.10.2"
+      ],
+      "milliseconds": 22.41,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-III-07",
+      "part": "III",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p03:chapter:1:clause:1.14.2.1:marker:a:pdf-0032-line-0008"
+      ],
+      "milliseconds": 22.37,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-III-08",
+      "part": "III",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p03:chapter:1:clause:1.15.3"
+      ],
+      "milliseconds": 22.38,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-III-09",
+      "part": "III",
+      "type": "appendix",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p03:appendix:D:clause:D.9.3"
+      ],
+      "milliseconds": 22.84,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-III-10",
+      "part": "III",
+      "type": "appendix",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p03:appendix:D:clause:D.14.2.2"
+      ],
+      "milliseconds": 22.39,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IV-01",
+      "part": "IV",
+      "type": "cross-reference",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p04:chapter:1:clause:1.3.1"
+      ],
+      "milliseconds": 22.27,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IV-02",
+      "part": "IV",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p04:chapter:2:clause:2.6:marker:b:pdf-0015-line-0012"
+      ],
+      "milliseconds": 15.44,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IV-03",
+      "part": "IV",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p04:chapter:2:clause:2.11"
+      ],
+      "milliseconds": 22.0,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IV-04",
+      "part": "IV",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p04:chapter:3:clause:3.5.1"
+      ],
+      "milliseconds": 22.29,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IV-05",
+      "part": "IV",
+      "type": "table",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p04:table:4.3.1:at:pdf-0029-line-0016-char-0000"
+      ],
+      "milliseconds": 22.5,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IV-06",
+      "part": "IV",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p04:chapter:3:clause:3.5.2"
+      ],
+      "milliseconds": 22.52,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IV-07",
+      "part": "IV",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p04:chapter:3:clause:3.9.2"
+      ],
+      "milliseconds": 22.41,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IV-08",
+      "part": "IV",
+      "type": "definition",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p04:chapter:3:clause:3.10"
+      ],
+      "milliseconds": 22.32,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IV-09",
+      "part": "IV",
+      "type": "exact",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p04:chapter:3:clause:3.13.3"
+      ],
+      "milliseconds": 22.27,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IV-10",
+      "part": "IV",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p04:chapter:3:clause:3.13.5"
+      ],
+      "milliseconds": 22.25,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-V-01",
+      "part": "V",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p05:chapter:2:clause:2.1.1"
+      ],
+      "milliseconds": 22.13,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-V-02",
+      "part": "V",
+      "type": "exact",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p05:chapter:2:clause:2.2.1"
+      ],
+      "milliseconds": 22.14,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-V-03",
+      "part": "V",
+      "type": "table",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p05:table:5.2.1:at:pdf-0012-line-0002-char-0000"
+      ],
+      "milliseconds": 22.09,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-V-04",
+      "part": "V",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p05:chapter:2:clause:2.2.10"
+      ],
+      "milliseconds": 22.21,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-V-05",
+      "part": "V",
+      "type": "cross-reference",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p05:chapter:2:clause:2.3.1"
+      ],
+      "milliseconds": 22.17,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-V-06",
+      "part": "V",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p05:chapter:2:clause:2.3.2.2"
+      ],
+      "milliseconds": 22.25,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-V-07",
+      "part": "V",
+      "type": "cross-reference",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p05:chapter:2:clause:2.4.1"
+      ],
+      "milliseconds": 22.44,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-V-08",
+      "part": "V",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p05:chapter:2:clause:2.7.3"
+      ],
+      "milliseconds": 22.34,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-V-09",
+      "part": "V",
+      "type": "cross-reference",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p05:chapter:2:clause:2.9.1"
+      ],
+      "milliseconds": 22.34,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-V-10",
+      "part": "V",
+      "type": "exact",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p05:chapter:2:clause:2.17"
+      ],
+      "milliseconds": 28.49,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VI-01",
+      "part": "VI",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p06:chapter:1:clause:1.2.1"
+      ],
+      "milliseconds": 22.38,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VI-02",
+      "part": "VI",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p06:chapter:1:clause:1.4.2"
+      ],
+      "milliseconds": 22.26,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VI-03",
+      "part": "VI",
+      "type": "definition",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p06:chapter:2:clause:2.2.2"
+      ],
+      "milliseconds": 22.28,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VI-04",
+      "part": "VI",
+      "type": "cross-reference",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p06:chapter:2:clause:2.5.1"
+      ],
+      "milliseconds": 21.87,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VI-05",
+      "part": "VI",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p06:chapter:3:clause:3.2"
+      ],
+      "milliseconds": 21.99,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VI-06",
+      "part": "VI",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p06:chapter:3:clause:3.4.1"
+      ],
+      "milliseconds": 21.93,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VI-07",
+      "part": "VI",
+      "type": "exact",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p06:chapter:4:clause:4.1"
+      ],
+      "milliseconds": 22.11,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VI-08",
+      "part": "VI",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p06:chapter:5:clause:5.5.1.2"
+      ],
+      "milliseconds": 28.56,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VI-09",
+      "part": "VI",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p06:chapter:5:clause:5.10.4"
+      ],
+      "milliseconds": 22.11,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VI-10",
+      "part": "VI",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p06:chapter:6:clause:6.6.5.1"
+      ],
+      "milliseconds": 22.08,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VII-01",
+      "part": "VII",
+      "type": "procedure",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p07:chapter:1:clause:1.4.3"
+      ],
+      "milliseconds": 22.22,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VII-02",
+      "part": "VII",
+      "type": "cross-reference",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p07:chapter:1:clause:1.5.4"
+      ],
+      "milliseconds": 22.21,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VII-03",
+      "part": "VII",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p07:chapter:1:clause:1.7.1"
+      ],
+      "milliseconds": 21.99,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VII-04",
+      "part": "VII",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p07:chapter:1:clause:1.8"
+      ],
+      "milliseconds": 21.62,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VII-05",
+      "part": "VII",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p07:chapter:2:clause:2.1.3"
+      ],
+      "milliseconds": 21.01,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VII-06",
+      "part": "VII",
+      "type": "cross-reference",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p07:chapter:3:clause:3.3.1"
+      ],
+      "milliseconds": 21.73,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VII-07",
+      "part": "VII",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p07:chapter:3:clause:3.6.6"
+      ],
+      "milliseconds": 22.37,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VII-08",
+      "part": "VII",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p07:chapter:3:clause:3.7.4"
+      ],
+      "milliseconds": 21.73,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VII-09",
+      "part": "VII",
+      "type": "procedure",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p07:chapter:4:clause:4.1.2"
+      ],
+      "milliseconds": 21.96,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VII-10",
+      "part": "VII",
+      "type": "definition",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p07:chapter:5:clause:5.1"
+      ],
+      "milliseconds": 21.7,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VIII-01",
+      "part": "VIII",
+      "type": "table",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p08:table:8.1.15:at:pdf-0038-line-0007-char-0000"
+      ],
+      "milliseconds": 22.15,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VIII-02",
+      "part": "VIII",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p08:chapter:1:clause:1.3.9.2:marker:c:pdf-0065-line-0002"
+      ],
+      "milliseconds": 22.35,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VIII-03",
+      "part": "VIII",
+      "type": "ambiguous",
+      "expected_status": "ambiguous",
+      "actual_status": "ambiguous",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p08:chapter:1:clause:1.3.16",
+        "bnbc:2020:p08:chapter:1:clause:1.3.17"
+      ],
+      "milliseconds": 22.45,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        2
+      ],
+      "first_complete_locator_rank": 2,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VIII-04",
+      "part": "VIII",
+      "type": "exact",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p08:chapter:3:clause:3.2"
+      ],
+      "milliseconds": 22.09,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VIII-05",
+      "part": "VIII",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p08:chapter:4:clause:4.1.2.2"
+      ],
+      "milliseconds": 22.25,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VIII-06",
+      "part": "VIII",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p08:chapter:4:clause:4.6.2.2"
+      ],
+      "milliseconds": 25.76,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VIII-07",
+      "part": "VIII",
+      "type": "procedure",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p08:chapter:4:clause:4.7.1"
+      ],
+      "milliseconds": 28.14,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VIII-08",
+      "part": "VIII",
+      "type": "table",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p08:table:8.5.1(b):at:pdf-0312-line-0002-char-0000:source-row:001"
+      ],
+      "milliseconds": 22.09,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VIII-09",
+      "part": "VIII",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p08:chapter:5:clause:5.9.1.2"
+      ],
+      "milliseconds": 21.99,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-VIII-10",
+      "part": "VIII",
+      "type": "definition",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p08:chapter:6:clause:6.3:definition:building-sewer:pdf-0347-line-0002"
+      ],
+      "milliseconds": 22.22,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IX-01",
+      "part": "IX",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.1"
+      ],
+      "milliseconds": 22.07,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IX-02",
+      "part": "IX",
+      "type": "ambiguous",
+      "expected_status": "ambiguous",
+      "actual_status": "ambiguous",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.3.2",
+        "bnbc:2020:p09:chapter:1:clause:1.2.3.3"
+      ],
+      "milliseconds": 22.32,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        2
+      ],
+      "first_complete_locator_rank": 2,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IX-03",
+      "part": "IX",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.4.1"
+      ],
+      "milliseconds": 22.32,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IX-04",
+      "part": "IX",
+      "type": "procedure",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.6.3"
+      ],
+      "milliseconds": 22.23,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IX-05",
+      "part": "IX",
+      "type": "cross-reference",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p09:chapter:1:clause:1.3.2.1"
+      ],
+      "milliseconds": 22.23,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IX-06",
+      "part": "IX",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p09:chapter:2:clause:2.1.2.4"
+      ],
+      "milliseconds": 22.18,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IX-07",
+      "part": "IX",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p09:chapter:2:clause:2.3.1"
+      ],
+      "milliseconds": 22.09,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IX-08",
+      "part": "IX",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p09:chapter:3:clause:3.6"
+      ],
+      "milliseconds": 22.31,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IX-09",
+      "part": "IX",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p09:chapter:3:clause:3.7.3"
+      ],
+      "milliseconds": 22.04,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-IX-10",
+      "part": "IX",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p09:chapter:3:clause:3.8.3.2"
+      ],
+      "milliseconds": 21.81,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-X-01",
+      "part": "X",
+      "type": "out-of-scope",
+      "expected_status": "out_of_scope",
+      "actual_status": "out_of_scope",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p10:chapter:1:clause:1.1.1"
+      ],
+      "milliseconds": 21.89,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-X-02",
+      "part": "X",
+      "type": "definition",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p10:chapter:1:clause:1.3:definition:electric-sign:pdf-0005-line-0009"
+      ],
+      "milliseconds": 22.16,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-X-03",
+      "part": "X",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p10:chapter:1:clause:1.4.2:marker:a:pdf-0006-line-0013"
+      ],
+      "milliseconds": 22.25,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-X-04",
+      "part": "X",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p10:chapter:1:clause:1.4.4:marker:c:pdf-0009-line-0008"
+      ],
+      "milliseconds": 22.21,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-X-05",
+      "part": "X",
+      "type": "exception",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p10:chapter:1:clause:1.4.7"
+      ],
+      "milliseconds": 22.17,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-X-06",
+      "part": "X",
+      "type": "table",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p10:table:10.1.2:at:pdf-0015-line-0010-char-0000"
+      ],
+      "milliseconds": 22.12,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-X-07",
+      "part": "X",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p10:chapter:2:clause:2.2.3"
+      ],
+      "milliseconds": 22.23,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-X-08",
+      "part": "X",
+      "type": "cross-reference",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p10:chapter:2:clause:2.3"
+      ],
+      "milliseconds": 22.81,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-X-09",
+      "part": "X",
+      "type": "exact",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p10:chapter:3:clause:3.2.4"
+      ],
+      "milliseconds": 22.2,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    },
+    {
+      "case_id": "HO-X-10",
+      "part": "X",
+      "type": "rule",
+      "expected_status": "found",
+      "actual_status": "found",
+      "citation_hits": [
+        true
+      ],
+      "candidate_ids": [
+        "bnbc:2020:p10:chapter:3:clause:3.6.3"
+      ],
+      "milliseconds": 22.13,
+      "lookup_citations_passed": true,
+      "printed_locator_hits": [
+        true
+      ],
+      "first_citation_ranks": [
+        1
+      ],
+      "first_complete_locator_rank": 1,
+      "all_locators_in_first_five": true,
+      "printed_locator_status_passed": true
+    }
+  ],
+  "printed_locator_status_totals": {
+    "pass": 100
+  },
+  "ranked_citation_metrics": {
+    "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+    "answerable_cases": 99,
+    "expected_citations": 99,
+    "citations_located_in_top_five": 99,
+    "all_citations_located_in_top_five_cases": 99,
+    "mean_reciprocal_citation_rank_at_five": 0.9899
+  },
+  "development_locator_outcomes": {
+    "natural_language": {
+      "cases": 90,
+      "status_and_locators_passed": 90,
+      "first_complete_locator_rank_counts": {
+        "rank_1": 88,
+        "ranks_2_through_5": 2,
+        "no_complete_locators_in_first_five": 0
+      }
+    },
+    "exact": {
+      "cases": 9,
+      "status_and_locators_passed": 9,
+      "first_complete_locator_rank_counts": {
+        "rank_1": 9,
+        "ranks_2_through_5": 0,
+        "no_complete_locators_in_first_five": 0
+      }
+    },
+    "abstention_or_source_exclusion": {
+      "cases": 1,
+      "expected_exclusion_passed": 1,
+      "returned_found": 0
+    },
+    "answerable_without_locator_judgments": 0,
+    "scope": "Development locator evidence and reply status. Independent relevant seed IDs and mandatory evidence judgments are required for release Recall@k and bundle metrics."
+  },
+  "metrics_by_part": {
+    "I": {
+      "cases": 10,
+      "citation_status_passed": 10,
+      "printed_locator_status_passed": 10,
+      "latency_ms": {
+        "count": 10,
+        "p50": 22.34,
+        "p95": 25.08,
+        "max": 26.75
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 10,
+      "expected_citations": 10,
+      "citations_located_in_top_five": 10,
+      "all_citations_located_in_top_five_cases": 10,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "II": {
+      "cases": 10,
+      "citation_status_passed": 10,
+      "printed_locator_status_passed": 10,
+      "latency_ms": {
+        "count": 10,
+        "p50": 22.16,
+        "p95": 25.51,
+        "max": 27.97
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 10,
+      "expected_citations": 10,
+      "citations_located_in_top_five": 10,
+      "all_citations_located_in_top_five_cases": 10,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "III": {
+      "cases": 10,
+      "citation_status_passed": 10,
+      "printed_locator_status_passed": 10,
+      "latency_ms": {
+        "count": 10,
+        "p50": 22.38,
+        "p95": 22.73,
+        "max": 22.84
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 10,
+      "expected_citations": 10,
+      "citations_located_in_top_five": 10,
+      "all_citations_located_in_top_five_cases": 10,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "IV": {
+      "cases": 10,
+      "citation_status_passed": 10,
+      "printed_locator_status_passed": 10,
+      "latency_ms": {
+        "count": 10,
+        "p50": 22.28,
+        "p95": 22.51,
+        "max": 22.52
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 10,
+      "expected_citations": 10,
+      "citations_located_in_top_five": 10,
+      "all_citations_located_in_top_five_cases": 10,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "V": {
+      "cases": 10,
+      "citation_status_passed": 10,
+      "printed_locator_status_passed": 10,
+      "latency_ms": {
+        "count": 10,
+        "p50": 22.23,
+        "p95": 25.77,
+        "max": 28.49
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 10,
+      "expected_citations": 10,
+      "citations_located_in_top_five": 10,
+      "all_citations_located_in_top_five_cases": 10,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "VI": {
+      "cases": 10,
+      "citation_status_passed": 10,
+      "printed_locator_status_passed": 10,
+      "latency_ms": {
+        "count": 10,
+        "p50": 22.11,
+        "p95": 25.78,
+        "max": 28.56
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 10,
+      "expected_citations": 10,
+      "citations_located_in_top_five": 10,
+      "all_citations_located_in_top_five_cases": 10,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "VII": {
+      "cases": 10,
+      "citation_status_passed": 10,
+      "printed_locator_status_passed": 10,
+      "latency_ms": {
+        "count": 10,
+        "p50": 21.84,
+        "p95": 22.3,
+        "max": 22.37
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 10,
+      "expected_citations": 10,
+      "citations_located_in_top_five": 10,
+      "all_citations_located_in_top_five_cases": 10,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "VIII": {
+      "cases": 10,
+      "citation_status_passed": 10,
+      "printed_locator_status_passed": 10,
+      "latency_ms": {
+        "count": 10,
+        "p50": 22.23,
+        "p95": 27.07,
+        "max": 28.14
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 10,
+      "expected_citations": 10,
+      "citations_located_in_top_five": 10,
+      "all_citations_located_in_top_five_cases": 10,
+      "mean_reciprocal_citation_rank_at_five": 0.95
+    },
+    "IX": {
+      "cases": 10,
+      "citation_status_passed": 10,
+      "printed_locator_status_passed": 10,
+      "latency_ms": {
+        "count": 10,
+        "p50": 22.2,
+        "p95": 22.32,
+        "max": 22.32
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 10,
+      "expected_citations": 10,
+      "citations_located_in_top_five": 10,
+      "all_citations_located_in_top_five_cases": 10,
+      "mean_reciprocal_citation_rank_at_five": 0.95
+    },
+    "X": {
+      "cases": 10,
+      "citation_status_passed": 10,
+      "printed_locator_status_passed": 10,
+      "latency_ms": {
+        "count": 10,
+        "p50": 22.19,
+        "p95": 22.56,
+        "max": 22.81
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 9,
+      "expected_citations": 9,
+      "citations_located_in_top_five": 9,
+      "all_citations_located_in_top_five_cases": 9,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    }
+  },
+  "metrics_by_query_type": {
+    "rule": {
+      "cases": 34,
+      "citation_status_passed": 34,
+      "printed_locator_status_passed": 34,
+      "latency_ms": {
+        "count": 34,
+        "p50": 22.21,
+        "p95": 23.58,
+        "max": 26.75
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 34,
+      "expected_citations": 34,
+      "citations_located_in_top_five": 34,
+      "all_citations_located_in_top_five_cases": 34,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "exception": {
+      "cases": 19,
+      "citation_status_passed": 19,
+      "printed_locator_status_passed": 19,
+      "latency_ms": {
+        "count": 19,
+        "p50": 22.25,
+        "p95": 23.58,
+        "max": 28.56
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 19,
+      "expected_citations": 19,
+      "citations_located_in_top_five": 19,
+      "all_citations_located_in_top_five_cases": 19,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "definition": {
+      "cases": 9,
+      "citation_status_passed": 9,
+      "printed_locator_status_passed": 9,
+      "latency_ms": {
+        "count": 9,
+        "p50": 22.18,
+        "p95": 22.64,
+        "max": 22.85
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 9,
+      "expected_citations": 9,
+      "citations_located_in_top_five": 9,
+      "all_citations_located_in_top_five_cases": 9,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "table": {
+      "cases": 9,
+      "citation_status_passed": 9,
+      "printed_locator_status_passed": 9,
+      "latency_ms": {
+        "count": 9,
+        "p50": 22.15,
+        "p95": 22.51,
+        "max": 22.51
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 9,
+      "expected_citations": 9,
+      "citations_located_in_top_five": 9,
+      "all_citations_located_in_top_five_cases": 9,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "exact": {
+      "cases": 9,
+      "citation_status_passed": 9,
+      "printed_locator_status_passed": 9,
+      "latency_ms": {
+        "count": 9,
+        "p50": 22.14,
+        "p95": 28.28,
+        "max": 28.49
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 9,
+      "expected_citations": 9,
+      "citations_located_in_top_five": 9,
+      "all_citations_located_in_top_five_cases": 9,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "procedure": {
+      "cases": 5,
+      "citation_status_passed": 5,
+      "printed_locator_status_passed": 5,
+      "latency_ms": {
+        "count": 5,
+        "p50": 22.22,
+        "p95": 26.96,
+        "max": 28.14
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 5,
+      "expected_citations": 5,
+      "citations_located_in_top_five": 5,
+      "all_citations_located_in_top_five_cases": 5,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "figure": {
+      "cases": 1,
+      "citation_status_passed": 1,
+      "printed_locator_status_passed": 1,
+      "latency_ms": {
+        "count": 1,
+        "p50": 22.11,
+        "p95": 22.11,
+        "max": 22.11
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 1,
+      "expected_citations": 1,
+      "citations_located_in_top_five": 1,
+      "all_citations_located_in_top_five_cases": 1,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "appendix": {
+      "cases": 2,
+      "citation_status_passed": 2,
+      "printed_locator_status_passed": 2,
+      "latency_ms": {
+        "count": 2,
+        "p50": 22.62,
+        "p95": 22.82,
+        "max": 22.84
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 2,
+      "expected_citations": 2,
+      "citations_located_in_top_five": 2,
+      "all_citations_located_in_top_five_cases": 2,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "cross-reference": {
+      "cases": 9,
+      "citation_status_passed": 9,
+      "printed_locator_status_passed": 9,
+      "latency_ms": {
+        "count": 9,
+        "p50": 22.23,
+        "p95": 22.66,
+        "max": 22.81
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 9,
+      "expected_citations": 9,
+      "citations_located_in_top_five": 9,
+      "all_citations_located_in_top_five_cases": 9,
+      "mean_reciprocal_citation_rank_at_five": 1.0
+    },
+    "ambiguous": {
+      "cases": 2,
+      "citation_status_passed": 2,
+      "printed_locator_status_passed": 2,
+      "latency_ms": {
+        "count": 2,
+        "p50": 22.38,
+        "p95": 22.44,
+        "max": 22.45
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 2,
+      "expected_citations": 2,
+      "citations_located_in_top_five": 2,
+      "all_citations_located_in_top_five_cases": 2,
+      "mean_reciprocal_citation_rank_at_five": 0.5
+    },
+    "out-of-scope": {
+      "cases": 1,
+      "citation_status_passed": 1,
+      "printed_locator_status_passed": 1,
+      "latency_ms": {
+        "count": 1,
+        "p50": 21.89,
+        "p95": 21.89,
+        "max": 21.89
+      },
+      "scope": "Citation locators in returned evidence only. This is a development proxy for ranked retrieval.",
+      "answerable_cases": 0,
+      "expected_citations": 0,
+      "citations_located_in_top_five": 0,
+      "all_citations_located_in_top_five_cases": 0,
+      "mean_reciprocal_citation_rank_at_five": null
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "manifest_sha256": "e8b2e5005005dd5419d4d17e0aa1c0be359ca0ea2dfdfbb1c2b68919db1d6661",
+  "tokenizer": "o200k_base",
+  "tiktoken_version": "0.14.0",
+  "frozen_budgets": {
+    "sqlite": 3072,
+    "topics": 4160
+  },
+  "sessions": [
+    {
+      "route": "sqlite",
+      "case": "stack",
+      "tokens": 670,
+      "stopping_input_tokens": 606,
+      "steps": [
+        {
+          "input_tokens": 37,
+          "call_tokens": 27,
+          "milliseconds": 228.9
+        }
+      ],
+      "trace": [
+        {
+          "system": "Use corpus_find(query) to locate a governing source record."
+        },
+        {
+          "user": "Which live-load row covers library stack rooms, and under what conditions does it apply?"
+        },
+        {
+          "assistant": {
+            "tool": "corpus_find",
+            "argument": "Which live-load row covers library stack rooms, and under what conditions does it apply?"
+          }
+        },
+        {
+          "tool": "{\"status\":\"found\",\"revision_sha256\":\"e8b2e5005005dd5419d4d17e0aa1c0be359ca0ea2dfdfbb1c2b68919db1d6661\",\"record\":{\"id\":\"bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039\",\"kind\":\"table_row\",\"part\":6,\"title\":\"Libraries › Stack rooms\",\"source\":\"bnbc:2020:p06\",\"source_sha256\":\"4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416\",\"pages\":[68,70],\"review_status\":\"unreviewed\",\"numeric_use\":\"prohibited\",\"availability\":\"source_bound_table_row\",\"table\":{\"caption\":\"Table 6.2.3: Minimum Uniformly Distributed and Concentrated Live Loadsᵃ\",\"headers\":[\"Occupancy or Use\",\"Uniform, kN/m²\",\"Concentrated, kN\"],\"rows\":[{\"cells\":[\"Stack rooms\",\"7.20ᵈ\",\"4.50\"],\"pdf_page\":68}],\"notes\":[{\"note_id\":\"a\",\"pdf_page\":70,\"text\":\"If the average weight of equipment, machinery, raw materials and products exceeds the table value, use the actual maximum probable weight in its actual loading pattern.\"},{\"note_id\":\"d\",\"pdf_page\":70,\"text\":\"Non-mobile, double-faced book stacks. Nominal stack-unit height ≤ 2290 mm, nominal shelf depth ≤ 300 mm per face, aisles ≥ 900 mm between parallel rows.\"}],\"context_rows\":[{\"cells\":[\"Libraries\"],\"pdf_page\":68}]},\"artifacts\":{\"data\":\"content/assets/assets/p06/table-p0066-l0030-66eec9c44ae0.json\"},\"citation\":\"BNBC 2020 Part VI Ch. 2, Table 6.2.3, row PDF 68, notes PDF 70, §2.3.5 PDF 66\",\"load_application\":{\"reference\":\"§§2.3.3 and 2.3.5\",\"pdf_page\":66,\"text\":\"Use the greatest actual imposed loads and at least the prescribed uniform or concentrated case that produces the most critical effect. Evaluate those cases separately. Unless specified otherwise, apply the concentrated load over 300 × 300 mm at the location of maximum stress.\"}}}"
+        }
+      ],
+      "record_id": "bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039"
+    },
+    {
+      "route": "sqlite",
+      "case": "setback",
+      "tokens": 739,
+      "stopping_input_tokens": 651,
+      "steps": [
+        {
+          "input_tokens": 49,
+          "call_tokens": 39,
+          "milliseconds": 219.96
+        }
+      ],
+      "trace": [
+        {
+          "system": "Use corpus_find(query) to locate a governing source record."
+        },
+        {
+          "user": "রাস্তা ও প্লটের সীমানা থেকে ভবনের সেটব্যাক সম্পর্কে ড্যাপের কোন ধারা প্রযোজ্য?"
+        },
+        {
+          "assistant": {
+            "tool": "corpus_find",
+            "argument": "রাস্তা ও প্লটের সীমানা থেকে ভবনের সেটব্যাক সম্পর্কে ড্যাপের কোন ধারা প্রযোজ্য?"
+          }
+        },
+        {
+          "tool": "{\"status\":\"found\",\"revision_sha256\":\"e8b2e5005005dd5419d4d17e0aa1c0be359ca0ea2dfdfbb1c2b68919db1d6661\",\"record\":{\"id\":\"dap:2022-2035:v1:3.6.2.1\",\"kind\":\"planning_provision\",\"title\":\"ভবন/স্থাপনার সেটব্যাক\",\"printed_id\":\"3.6.2.1\",\"source\":\"related-DAP part 1\",\"pages\":[127,127],\"source_sha256\":\"842086990eeddaba0714a6db8bbd1977eacca082bdcb7c4326a10bbb4353897b\",\"text\":\"ভবনের উচ্চতা প্রধান নিয়ামক। রাস্তা ও প্লটের সীমানা থেকে ন্যূনতম সেটব্যাক ভবনের উচ্চতার সমানুপাতিক।\\nপেছনের সেটব্যাক পাশের সেটব্যাকের সমান বা বেশি।\\nসাশ্রয়ী আবাসনের মতো বিশেষ ব্যবহারে মান ভিন্ন হতে পারে।\\nসেটব্যাকের মধ্যে কক্ষ বা বারান্দার মতো বাসযোগ্য অংশ অনুমোদিত নয়। অবাসযোগ্য উপাদান বিধিমালা অনুযায়ী পরিমাণমতো অনুমোদন পেতে পারে।\\nসুনির্দিষ্ট পরিমাণ ও ব্যতিক্রম ইমারত নির্মাণ বিধিমালা নির্ধারণ করে।\",\"citation\":\"বিশদ অঞ্চল পরিকল্পনা (২০২২–২০৩৫), প্রথম খণ্ড, §৩.৬.২.১, PDF 127 (মুদ্রিত ১০৩), বাঁ কলাম ও ডান কলামের ওপরের অংশ\",\"printed_page\":103,\"regions\":[{\"column\":\"left\",\"coord_origin\":\"BOTTOMLEFT\",\"bounds\":[44.15,621.73,268.09,402.06]},{\"column\":\"right\",\"coord_origin\":\"BOTTOMLEFT\",\"bounds\":[292.07,603.56,498.02,414.06]}],\"review_status\":\"original_page_checked\",\"availability\":\"source_checked_pilot_provision\",\"numeric_use\":\"prohibited\",\"artifacts\":{\"data\":\"content/dap/volume-1/pages-0121-0128.json\",\"markdown\":\"content/dap/setback-3.6.2.1.md\",\"region_evidence\":\"content/dap/setback-3.6.2.1-regions.json\"}},\"missing_detail\":\"Identify building height, road and plot boundaries, and any special-use provision. The DAP provision gives the governing principle and refers exact dimensions and exceptions to the applicable building rules.\"}"
+        }
+      ],
+      "record_id": "dap:2022-2035:v1:3.6.2.1"
+    },
+    {
+      "route": "sqlite",
+      "case": "library",
+      "tokens": 3036,
+      "stopping_input_tokens": 1369,
+      "steps": [
+        {
+          "input_tokens": 29,
+          "call_tokens": 19,
+          "milliseconds": 222.22
+        },
+        {
+          "input_tokens": 772,
+          "call_tokens": 20
+        },
+        {
+          "input_tokens": 807,
+          "call_tokens": 20,
+          "milliseconds": 227.8
+        }
+      ],
+      "trace": [
+        {
+          "system": "Use corpus_find(query) to locate a governing source record."
+        },
+        {
+          "user": "What floor live load applies to a library?"
+        },
+        {
+          "assistant": {
+            "tool": "corpus_find",
+            "argument": "What floor live load applies to a library?"
+          }
+        },
+        {
+          "tool": "{\"status\":\"ambiguous\",\"revision_sha256\":\"e8b2e5005005dd5419d4d17e0aa1c0be359ca0ea2dfdfbb1c2b68919db1d6661\",\"choices\":[{\"id\":\"bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r038\",\"title\":\"Libraries › Reading rooms\",\"part\":6,\"kind\":\"table_row\",\"printed_id\":null,\"source\":\"bnbc:2020:p06\",\"source_sha256\":\"4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416\",\"pages\":[68,70],\"review_status\":\"unreviewed\",\"numeric_use\":\"prohibited\",\"citation\":\"BNBC 2020 Part 6, Table 6.2.3, PDF 68–70\",\"availability\":\"source_bound_table_row\",\"file\":\"records/84/84486998f6849abdb2d35df0ef9bd579f4d79ec6ad8beb3b728d40f141223345.json\"},{\"id\":\"bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039\",\"title\":\"Libraries › Stack rooms\",\"part\":6,\"kind\":\"table_row\",\"printed_id\":null,\"source\":\"bnbc:2020:p06\",\"source_sha256\":\"4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416\",\"pages\":[68,70],\"review_status\":\"unreviewed\",\"numeric_use\":\"prohibited\",\"citation\":\"BNBC 2020 Part VI Ch. 2, Table 6.2.3, row PDF 68, notes PDF 70, §2.3.5 PDF 66\",\"availability\":\"source_bound_table_row\",\"file\":\"records/ec/eceeb1de5793acde3f92708dfbb7a9433536b4a3b6730decdcf3926301d0ea13.json\"},{\"id\":\"bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r040\",\"title\":\"Libraries › Corridors above first floor\",\"part\":6,\"kind\":\"table_row\",\"printed_id\":null,\"source\":\"bnbc:2020:p06\",\"source_sha256\":\"4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416\",\"pages\":[68,70],\"review_status\":\"unreviewed\",\"numeric_use\":\"prohibited\",\"citation\":\"BNBC 2020 Part 6, Table 6.2.3, PDF 68–70\",\"availability\":\"source_bound_table_row\",\"file\":\"records/8f/8f9aae0d39c2bc2bbd06c1c950feee42a6960c23fdcc4ff8ccc1d37920d4c893.json\"}],\"missing_detail\":\"Which room use? For corridors, which floor?\"}"
+        },
+        {
+          "assistant": "Is it a reading room, stack room, or corridor above the first floor?"
+        },
+        {
+          "user": "It is a library stack room with the conditions in footnote d."
+        },
+        {
+          "assistant": {
+            "tool": "corpus_find",
+            "argument": "Library stack rooms with the conditions in footnote d"
+          }
+        },
+        {
+          "tool": "{\"status\":\"found\",\"revision_sha256\":\"e8b2e5005005dd5419d4d17e0aa1c0be359ca0ea2dfdfbb1c2b68919db1d6661\",\"record\":{\"id\":\"bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039\",\"kind\":\"table_row\",\"part\":6,\"title\":\"Libraries › Stack rooms\",\"source\":\"bnbc:2020:p06\",\"source_sha256\":\"4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416\",\"pages\":[68,70],\"review_status\":\"unreviewed\",\"numeric_use\":\"prohibited\",\"availability\":\"source_bound_table_row\",\"table\":{\"caption\":\"Table 6.2.3: Minimum Uniformly Distributed and Concentrated Live Loadsᵃ\",\"headers\":[\"Occupancy or Use\",\"Uniform, kN/m²\",\"Concentrated, kN\"],\"rows\":[{\"cells\":[\"Stack rooms\",\"7.20ᵈ\",\"4.50\"],\"pdf_page\":68}],\"notes\":[{\"note_id\":\"a\",\"pdf_page\":70,\"text\":\"If the average weight of equipment, machinery, raw materials and products exceeds the table value, use the actual maximum probable weight in its actual loading pattern.\"},{\"note_id\":\"d\",\"pdf_page\":70,\"text\":\"Non-mobile, double-faced book stacks. Nominal stack-unit height ≤ 2290 mm, nominal shelf depth ≤ 300 mm per face, aisles ≥ 900 mm between parallel rows.\"}],\"context_rows\":[{\"cells\":[\"Libraries\"],\"pdf_page\":68}]},\"artifacts\":{\"data\":\"content/assets/assets/p06/table-p0066-l0030-66eec9c44ae0.json\"},\"citation\":\"BNBC 2020 Part VI Ch. 2, Table 6.2.3, row PDF 68, notes PDF 70, §2.3.5 PDF 66\",\"load_application\":{\"reference\":\"§§2.3.3 and 2.3.5\",\"pdf_page\":66,\"text\":\"Use the greatest actual imposed loads and at least the prescribed uniform or concentrated case that produces the most critical effect. Evaluate those cases separately. Unless specified otherwise, apply the concentrated load over 300 × 300 mm at the location of maximum stress.\"}}}"
+        }
+      ],
+      "record_id": "bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039"
+    },
+    {
+      "route": "topics",
+      "case": "stack",
+      "tokens": 2043,
+      "stopping_input_tokens": 1242,
+      "steps": [
+        {
+          "input_tokens": 38,
+          "call_tokens": 10,
+          "milliseconds": 0.2
+        },
+        {
+          "input_tokens": 705,
+          "call_tokens": 48,
+          "milliseconds": 0.16
+        }
+      ],
+      "trace": [
+        {
+          "system": "Use read(path) to follow the topic map from MAP.md."
+        },
+        {
+          "user": "Which live-load row covers library stack rooms, and under what conditions does it apply?"
+        },
+        {
+          "assistant": {
+            "tool": "read",
+            "argument": "MAP.md"
+          }
+        },
+        {
+          "tool": "# BNBC and related documents\n\n- [Fire safety and exits](governing/fire-and-egress.md)\n- [Accessibility and wheelchair access](governing/accessibility.md)\n- [Parking and road access](governing/parking-and-roads.md)\n- [Setbacks, height and site overlays](governing/setbacks-and-overlays.md)\n- [FAR, ground coverage and building use](governing/far-and-use.md)\n- [Structural design and loads](governing/structure.md)\n- [Foundations, soil and seismic overlays](governing/foundations.md)\n  - [Seismic and flood hazards](governing/foundations-site-hazards.md)\n  - [Boreholes, soil sampling and soil classification](governing/foundations-soil-investigation.md)\n  - [Standard penetration testing (SPT)](governing/foundations-spt.md)\n  - [Cone penetration testing (CPT)](governing/foundations-cpt.md)\n  - [Geophysical testing](governing/foundations-geophysical.md)\n  - [Footings and rafts](governing/foundations-shallow.md)\n  - [Pile and shaft design](governing/foundations-deep.md)\n  - [Drilled shaft construction](governing/foundations-shaft-construction.md)\n  - [Pile driving, steel pile corrosion and protection](governing/foundations-pile-installation.md)\n  - [Machine foundations](governing/foundations-machinery.md)\n- [Room, stair and ceiling dimensions](governing/room-dimensions.md)\n- [Building services, drainage and ventilation](governing/building-services.md)\n- [Planning maps and sheet locations](governing/maps-and-planning.md)\n- [Occupancy, permits and approvals](governing/permits-and-approvals.md)\n- [Existing buildings](governing/existing-buildings.md)\n- [Site safety, signs and other provisions](governing/other.md)\n\n- [Library live loads by room use](library-room-use.md)\n- [Library stack-room loads](records/ec/eceeb1de5793acde3f92708dfbb7a9433536b4a3b6730decdcf3926301d0ea13.json)\n- [ভবনের সেটব্যাক](records/be/be0936da474164127be41cbfa287e4608b46871c11126ac67f20fe4896a51ee9.json)\n- [BNBC Parts and printed identifiers](PARTS.md)\n- [Reference aliases](ALIASES.md)\n- [Browse all topics](TOPICS.md)\n\nStructural topics: `governing/structure-*.md`.\n\nPrinted IDs: `ids/{two-digit Part}/{kind}/{printed ID}.md`. Lowercase. Write `(b)` as `-b`.\n"
+        },
+        {
+          "assistant": {
+            "tool": "read",
+            "argument": "records/ec/eceeb1de5793acde3f92708dfbb7a9433536b4a3b6730decdcf3926301d0ea13.json"
+          }
+        },
+        {
+          "tool": "{\"id\":\"bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039\",\"kind\":\"table_row\",\"part\":6,\"title\":\"Libraries › Stack rooms\",\"source\":\"bnbc:2020:p06\",\"source_sha256\":\"4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416\",\"pages\":[68,70],\"review_status\":\"unreviewed\",\"numeric_use\":\"prohibited\",\"availability\":\"source_bound_table_row\",\"table\":{\"caption\":\"Table 6.2.3: Minimum Uniformly Distributed and Concentrated Live Loadsᵃ\",\"headers\":[\"Occupancy or Use\",\"Uniform, kN/m²\",\"Concentrated, kN\"],\"rows\":[{\"cells\":[\"Stack rooms\",\"7.20ᵈ\",\"4.50\"],\"pdf_page\":68}],\"notes\":[{\"note_id\":\"a\",\"pdf_page\":70,\"text\":\"If the average weight of equipment, machinery, raw materials and products exceeds the table value, use the actual maximum probable weight in its actual loading pattern.\"},{\"note_id\":\"d\",\"pdf_page\":70,\"text\":\"Non-mobile, double-faced book stacks. Nominal stack-unit height ≤ 2290 mm, nominal shelf depth ≤ 300 mm per face, aisles ≥ 900 mm between parallel rows.\"}],\"context_rows\":[{\"cells\":[\"Libraries\"],\"pdf_page\":68}]},\"artifacts\":{\"data\":\"content/assets/assets/p06/table-p0066-l0030-66eec9c44ae0.json\"},\"citation\":\"BNBC 2020 Part VI Ch. 2, Table 6.2.3, row PDF 68, notes PDF 70, §2.3.5 PDF 66\",\"load_application\":{\"reference\":\"§§2.3.3 and 2.3.5\",\"pdf_page\":66,\"text\":\"Use the greatest actual imposed loads and at least the prescribed uniform or concentrated case that produces the most critical effect. Evaluate those cases separately. Unless specified otherwise, apply the concentrated load over 300 × 300 mm at the location of maximum stress.\"}}\n"
+        }
+      ],
+      "record_id": "bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039"
+    },
+    {
+      "route": "topics",
+      "case": "setback",
+      "tokens": 2051,
+      "stopping_input_tokens": 1231,
+      "steps": [
+        {
+          "input_tokens": 50,
+          "call_tokens": 10,
+          "milliseconds": 0.09
+        },
+        {
+          "input_tokens": 717,
+          "call_tokens": 43,
+          "milliseconds": 0.11
+        }
+      ],
+      "trace": [
+        {
+          "system": "Use read(path) to follow the topic map from MAP.md."
+        },
+        {
+          "user": "রাস্তা ও প্লটের সীমানা থেকে ভবনের সেটব্যাক সম্পর্কে ড্যাপের কোন ধারা প্রযোজ্য?"
+        },
+        {
+          "assistant": {
+            "tool": "read",
+            "argument": "MAP.md"
+          }
+        },
+        {
+          "tool": "# BNBC and related documents\n\n- [Fire safety and exits](governing/fire-and-egress.md)\n- [Accessibility and wheelchair access](governing/accessibility.md)\n- [Parking and road access](governing/parking-and-roads.md)\n- [Setbacks, height and site overlays](governing/setbacks-and-overlays.md)\n- [FAR, ground coverage and building use](governing/far-and-use.md)\n- [Structural design and loads](governing/structure.md)\n- [Foundations, soil and seismic overlays](governing/foundations.md)\n  - [Seismic and flood hazards](governing/foundations-site-hazards.md)\n  - [Boreholes, soil sampling and soil classification](governing/foundations-soil-investigation.md)\n  - [Standard penetration testing (SPT)](governing/foundations-spt.md)\n  - [Cone penetration testing (CPT)](governing/foundations-cpt.md)\n  - [Geophysical testing](governing/foundations-geophysical.md)\n  - [Footings and rafts](governing/foundations-shallow.md)\n  - [Pile and shaft design](governing/foundations-deep.md)\n  - [Drilled shaft construction](governing/foundations-shaft-construction.md)\n  - [Pile driving, steel pile corrosion and protection](governing/foundations-pile-installation.md)\n  - [Machine foundations](governing/foundations-machinery.md)\n- [Room, stair and ceiling dimensions](governing/room-dimensions.md)\n- [Building services, drainage and ventilation](governing/building-services.md)\n- [Planning maps and sheet locations](governing/maps-and-planning.md)\n- [Occupancy, permits and approvals](governing/permits-and-approvals.md)\n- [Existing buildings](governing/existing-buildings.md)\n- [Site safety, signs and other provisions](governing/other.md)\n\n- [Library live loads by room use](library-room-use.md)\n- [Library stack-room loads](records/ec/eceeb1de5793acde3f92708dfbb7a9433536b4a3b6730decdcf3926301d0ea13.json)\n- [ভবনের সেটব্যাক](records/be/be0936da474164127be41cbfa287e4608b46871c11126ac67f20fe4896a51ee9.json)\n- [BNBC Parts and printed identifiers](PARTS.md)\n- [Reference aliases](ALIASES.md)\n- [Browse all topics](TOPICS.md)\n\nStructural topics: `governing/structure-*.md`.\n\nPrinted IDs: `ids/{two-digit Part}/{kind}/{printed ID}.md`. Lowercase. Write `(b)` as `-b`.\n"
+        },
+        {
+          "assistant": {
+            "tool": "read",
+            "argument": "records/be/be0936da474164127be41cbfa287e4608b46871c11126ac67f20fe4896a51ee9.json"
+          }
+        },
+        {
+          "tool": "{\"id\":\"dap:2022-2035:v1:3.6.2.1\",\"kind\":\"planning_provision\",\"title\":\"ভবন/স্থাপনার সেটব্যাক\",\"printed_id\":\"3.6.2.1\",\"source\":\"related-DAP part 1\",\"pages\":[127,127],\"source_sha256\":\"842086990eeddaba0714a6db8bbd1977eacca082bdcb7c4326a10bbb4353897b\",\"text\":\"ভবনের উচ্চতা প্রধান নিয়ামক। রাস্তা ও প্লটের সীমানা থেকে ন্যূনতম সেটব্যাক ভবনের উচ্চতার সমানুপাতিক।\\nপেছনের সেটব্যাক পাশের সেটব্যাকের সমান বা বেশি।\\nসাশ্রয়ী আবাসনের মতো বিশেষ ব্যবহারে মান ভিন্ন হতে পারে।\\nসেটব্যাকের মধ্যে কক্ষ বা বারান্দার মতো বাসযোগ্য অংশ অনুমোদিত নয়। অবাসযোগ্য উপাদান বিধিমালা অনুযায়ী পরিমাণমতো অনুমোদন পেতে পারে।\\nসুনির্দিষ্ট পরিমাণ ও ব্যতিক্রম ইমারত নির্মাণ বিধিমালা নির্ধারণ করে।\",\"citation\":\"বিশদ অঞ্চল পরিকল্পনা (২০২২–২০৩৫), প্রথম খণ্ড, §৩.৬.২.১, PDF 127 (মুদ্রিত ১০৩), বাঁ কলাম ও ডান কলামের ওপরের অংশ\",\"printed_page\":103,\"regions\":[{\"column\":\"left\",\"coord_origin\":\"BOTTOMLEFT\",\"bounds\":[44.15,621.73,268.09,402.06]},{\"column\":\"right\",\"coord_origin\":\"BOTTOMLEFT\",\"bounds\":[292.07,603.56,498.02,414.06]}],\"review_status\":\"original_page_checked\",\"availability\":\"source_checked_pilot_provision\",\"numeric_use\":\"prohibited\",\"artifacts\":{\"data\":\"content/dap/volume-1/pages-0121-0128.json\",\"markdown\":\"content/dap/setback-3.6.2.1.md\",\"region_evidence\":\"content/dap/setback-3.6.2.1-regions.json\"}}\n"
+        }
+      ],
+      "record_id": "dap:2022-2035:v1:3.6.2.1"
+    },
+    {
+      "route": "topics",
+      "case": "library",
+      "tokens": 4122,
+      "stopping_input_tokens": 1472,
+      "steps": [
+        {
+          "input_tokens": 30,
+          "call_tokens": 10,
+          "milliseconds": 0.09
+        },
+        {
+          "input_tokens": 697,
+          "call_tokens": 12,
+          "milliseconds": 0.1
+        },
+        {
+          "input_tokens": 899,
+          "call_tokens": 20
+        },
+        {
+          "input_tokens": 934,
+          "call_tokens": 48,
+          "milliseconds": 0.1
+        }
+      ],
+      "trace": [
+        {
+          "system": "Use read(path) to follow the topic map from MAP.md."
+        },
+        {
+          "user": "What floor live load applies to a library?"
+        },
+        {
+          "assistant": {
+            "tool": "read",
+            "argument": "MAP.md"
+          }
+        },
+        {
+          "tool": "# BNBC and related documents\n\n- [Fire safety and exits](governing/fire-and-egress.md)\n- [Accessibility and wheelchair access](governing/accessibility.md)\n- [Parking and road access](governing/parking-and-roads.md)\n- [Setbacks, height and site overlays](governing/setbacks-and-overlays.md)\n- [FAR, ground coverage and building use](governing/far-and-use.md)\n- [Structural design and loads](governing/structure.md)\n- [Foundations, soil and seismic overlays](governing/foundations.md)\n  - [Seismic and flood hazards](governing/foundations-site-hazards.md)\n  - [Boreholes, soil sampling and soil classification](governing/foundations-soil-investigation.md)\n  - [Standard penetration testing (SPT)](governing/foundations-spt.md)\n  - [Cone penetration testing (CPT)](governing/foundations-cpt.md)\n  - [Geophysical testing](governing/foundations-geophysical.md)\n  - [Footings and rafts](governing/foundations-shallow.md)\n  - [Pile and shaft design](governing/foundations-deep.md)\n  - [Drilled shaft construction](governing/foundations-shaft-construction.md)\n  - [Pile driving, steel pile corrosion and protection](governing/foundations-pile-installation.md)\n  - [Machine foundations](governing/foundations-machinery.md)\n- [Room, stair and ceiling dimensions](governing/room-dimensions.md)\n- [Building services, drainage and ventilation](governing/building-services.md)\n- [Planning maps and sheet locations](governing/maps-and-planning.md)\n- [Occupancy, permits and approvals](governing/permits-and-approvals.md)\n- [Existing buildings](governing/existing-buildings.md)\n- [Site safety, signs and other provisions](governing/other.md)\n\n- [Library live loads by room use](library-room-use.md)\n- [Library stack-room loads](records/ec/eceeb1de5793acde3f92708dfbb7a9433536b4a3b6730decdcf3926301d0ea13.json)\n- [ভবনের সেটব্যাক](records/be/be0936da474164127be41cbfa287e4608b46871c11126ac67f20fe4896a51ee9.json)\n- [BNBC Parts and printed identifiers](PARTS.md)\n- [Reference aliases](ALIASES.md)\n- [Browse all topics](TOPICS.md)\n\nStructural topics: `governing/structure-*.md`.\n\nPrinted IDs: `ids/{two-digit Part}/{kind}/{printed ID}.md`. Lowercase. Write `(b)` as `-b`.\n"
+        },
+        {
+          "assistant": {
+            "tool": "read",
+            "argument": "library-room-use.md"
+          }
+        },
+        {
+          "tool": "# Libraries · BNBC 2020 Part 6, Table 6.2.3, PDF 68\n\nSelect the applicable room or occupancy use.\n\n- [Reading rooms](records/84/84486998f6849abdb2d35df0ef9bd579f4d79ec6ad8beb3b728d40f141223345.json)\n- [Stack rooms](records/ec/eceeb1de5793acde3f92708dfbb7a9433536b4a3b6730decdcf3926301d0ea13.json)\n- [Corridors above first floor](records/8f/8f9aae0d39c2bc2bbd06c1c950feee42a6960c23fdcc4ff8ccc1d37920d4c893.json)\n"
+        },
+        {
+          "assistant": "Is it a reading room, stack room, or corridor above the first floor?"
+        },
+        {
+          "user": "It is a library stack room with the conditions in footnote d."
+        },
+        {
+          "assistant": {
+            "tool": "read",
+            "argument": "records/ec/eceeb1de5793acde3f92708dfbb7a9433536b4a3b6730decdcf3926301d0ea13.json"
+          }
+        },
+        {
+          "tool": "{\"id\":\"bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039\",\"kind\":\"table_row\",\"part\":6,\"title\":\"Libraries › Stack rooms\",\"source\":\"bnbc:2020:p06\",\"source_sha256\":\"4072046f211b93a109d9bf73512e6ddbe4fc06fe49f13de3c571adc1d8ae2416\",\"pages\":[68,70],\"review_status\":\"unreviewed\",\"numeric_use\":\"prohibited\",\"availability\":\"source_bound_table_row\",\"table\":{\"caption\":\"Table 6.2.3: Minimum Uniformly Distributed and Concentrated Live Loadsᵃ\",\"headers\":[\"Occupancy or Use\",\"Uniform, kN/m²\",\"Concentrated, kN\"],\"rows\":[{\"cells\":[\"Stack rooms\",\"7.20ᵈ\",\"4.50\"],\"pdf_page\":68}],\"notes\":[{\"note_id\":\"a\",\"pdf_page\":70,\"text\":\"If the average weight of equipment, machinery, raw materials and products exceeds the table value, use the actual maximum probable weight in its actual loading pattern.\"},{\"note_id\":\"d\",\"pdf_page\":70,\"text\":\"Non-mobile, double-faced book stacks. Nominal stack-unit height ≤ 2290 mm, nominal shelf depth ≤ 300 mm per face, aisles ≥ 900 mm between parallel rows.\"}],\"context_rows\":[{\"cells\":[\"Libraries\"],\"pdf_page\":68}]},\"artifacts\":{\"data\":\"content/assets/assets/p06/table-p0066-l0030-66eec9c44ae0.json\"},\"citation\":\"BNBC 2020 Part VI Ch. 2, Table 6.2.3, row PDF 68, notes PDF 70, §2.3.5 PDF 66\",\"load_application\":{\"reference\":\"§§2.3.3 and 2.3.5\",\"pdf_page\":66,\"text\":\"Use the greatest actual imposed loads and at least the prescribed uniform or concentrated case that produces the most critical effect. Evaluate those cases separately. Unless specified otherwise, apply the concentrated load over 300 × 300 mm at the location of maximum stress.\"}}\n"
+        }
+      ],
+      "record_id": "bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039"
+    }
+  ]
+}

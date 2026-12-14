@@ -1,6 +1,6 @@
-# BNBC 2020 lookup database
+# BNBC 2020 Database
 
-Candidate 284 contains 31,034 cited records from 19 registered sources. Use the SQLite reader for compact evidence packets or open the file-only topic map. The repository contains the verified package under [lookup/](lookup/). [Download the complete ZIP and checksum receipt](https://github.com/AnwayDiptaPaul/bnbc-2020-database/releases/tag/candidate-284).
+The database includes 31,034 cited records from 19 registered sources. Use the SQLite reader for compact evidence packets or open the file-only topic map. The database files are under [lookup/](lookup/). [Download the complete ZIP and checksum receipt](https://github.com/AnwayDiptaPaul/bnbc-2020-database/releases/tag/candidate-284).
 
 ## Look up evidence
 
@@ -13,6 +13,8 @@ python -B -E -S -X utf8 -m bnbc_pipeline.corpus_lookup find . "Which live-load r
 python -B -E -S -X utf8 -m bnbc_pipeline.corpus_lookup find . "DAP Volume 1 Table 1.4" --exact
 ```
 
+See [database evidence](docs/README.md) for the source inventory, record schema, and lookup measurements.
+
 Across three scripted pilots, SQLite averaged 1,482 tokens and file-only lookup averaged 2,739 tokens through sufficient cited evidence. SQLite used 46% fewer tokens across those pilots.
 
-Candidate 284 is a discovery pre-release. Independent content review remains open. Use the cited originals to confirm evidence and applicability before making project decisions.
+This database is a discovery pre-release. Independent content review remains open. Use the cited originals to confirm evidence and applicability before making project decisions.

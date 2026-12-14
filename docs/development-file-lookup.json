@@ -1,0 +1,2580 @@
+{
+  "manifest_sha256": "e8b2e5005005dd5419d4d17e0aa1c0be359ca0ea2dfdfbb1c2b68919db1d6661",
+  "holdout_sha256": "28af2b002b5c572ce925d4939001768988ea96679c2a169be0c80f8d1aa60d44",
+  "sqlite_report_sha256": "458630d9998fa6336e0525351868b2d827c21642a17ea5b1f811a61c787b2dd7",
+  "scope": "Scripted curated Markdown routes on the reused development set. Route selection uses shared topic matchers. Evidence links are read from MAP.md and its Markdown destinations. Unrouted questions and independent answer sufficiency are outside the scored paths.",
+  "tokenizer": "o200k_base",
+  "totals": {
+    "same_targets": 100
+  },
+  "file_cost_for_matching_cited_paths": {
+    "count": 100,
+    "p50": 6237.5,
+    "p95": 10300.7,
+    "max": 11692,
+    "excludes": "Model-generated answers and optional image reads"
+  },
+  "results": [
+    {
+      "case_id": "HO-I-01",
+      "part": "I",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p01:chapter:1:clause:3:clause:2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Different specifications for the same work under two BNBC sections"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/ab/ab0f6d53b73de84443be24225645e97e584dfb78b3b5c21f95c413e4dcbda562.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p01:chapter:1:clause:3:clause:2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9739
+    },
+    {
+      "case_id": "HO-I-02",
+      "part": "I",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p01:chapter:1:clause:3:clause:3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Specific BNBC requirement prevails over a conflicting general requirement"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/3c/3c9446607265105e78058a273a6b649b0450e8ff5cf571ba340d75127e9b23f0.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p01:chapter:1:clause:3:clause:3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5352
+    },
+    {
+      "case_id": "HO-I-03",
+      "part": "I",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p01:chapter:1:clause:3:clause:6"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "When a BNBC appendix is mandatory"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/ef/efaf18478be0b3701735f25aee79bbcc668308e84439379a9e7b00cb3998ae59.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p01:chapter:1:clause:3:clause:6"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9693
+    },
+    {
+      "case_id": "HO-I-04",
+      "part": "I",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p01:chapter:1:clause:4:clause:1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Continuation of a lawful existing occupancy"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "governing/existing-buildings-occupancy.md",
+        "records/dd/ddcb932fc9c43b5c3ac521fdd7757fb3b379ce9b0effb23d05bc7c41b6801012.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p01:chapter:1:clause:4:clause:1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9668
+    },
+    {
+      "case_id": "HO-I-05",
+      "part": "I",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p01:chapter:1:clause:4:clause:6"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Requirements for changing the occupancy of an existing building"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "governing/existing-buildings-occupancy.md",
+        "records/63/63b6f10fa47f8bca9ec9361de805f12a6f0ab717d1d60b7cb6f7993d3dbed86a.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p01:chapter:1:clause:4:clause:6"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 10071
+    },
+    {
+      "case_id": "HO-I-06",
+      "part": "I",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p01:chapter:1:clause:5"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Repair and continued use of a designated historic building"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "governing/existing-buildings-conservation.md",
+        "records/ba/baf71a7470988a8ea89fb6a23779540e9f0d31f02b46cd17b6b9bed58baad0c7.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p01:chapter:1:clause:5"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 11202
+    },
+    {
+      "case_id": "HO-I-07",
+      "part": "I",
+      "type": "definition",
+      "sqlite_targets": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:basement"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Basement classification by depth below the main entry road"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/room-dimensions.md",
+        "records/a9/a97d1513c4e06aa3ba7c7a7638d74a0400031adc033c4bca979789ecea9b3e3e.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:basement"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 4824
+    },
+    {
+      "case_id": "HO-I-08",
+      "part": "I",
+      "type": "definition",
+      "sqlite_targets": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:conversion"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Meaning of conversion for a new occupancy permit"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/96/960d6f36a87493b8d8d99b50b3e97c0a79666e3e75d054ab5c6eb9b3a4c38872.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:conversion"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9652
+    },
+    {
+      "case_id": "HO-I-09",
+      "part": "I",
+      "type": "definition",
+      "sqlite_targets": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:height-of-building"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Reference datum for measuring overall building height"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/room-dimensions.md",
+        "records/84/84395412ae85680ef6e84f8701abef1ae9a9cfe5a0ba003ebc6e48313eac0c54.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:height-of-building"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 4811
+    },
+    {
+      "case_id": "HO-I-10",
+      "part": "I",
+      "type": "definition",
+      "sqlite_targets": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:room-height"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Finished ceiling or underside of beams when measuring room height"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/room-dimensions.md",
+        "records/a7/a7e87d98e9bbe22a11c52519513b64913262ef7bbf3abf2938386ddb9cee13e9.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p01:chapter:2:clause:6:definition:room-height"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 4798
+    },
+    {
+      "case_id": "HO-II-01",
+      "part": "II",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p02:chapter:1:clause:9:marker:d:pdf-0004-line-0020"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Whole-building alteration rule and the self-contained portion exception"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "governing/existing-buildings-occupancy.md",
+        "records/53/539a3b5715c1e03799019ee2dba371afdb35ba0b7686e06d9ec082e652a8186a.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p02:chapter:1:clause:9:marker:d:pdf-0004-line-0020"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9783
+    },
+    {
+      "case_id": "HO-II-02",
+      "part": "II",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p02:chapter:1:clause:9:marker:f:pdf-0005-line-0002"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Ordinary building repairs and exceptions to the notice exemption"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/e9/e9ee48cd3dbf22b908b029ba627c39fb2280519fcb7a020d13094078d39f516e.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p02:chapter:1:clause:9:marker:f:pdf-0005-line-0002"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9814
+    },
+    {
+      "case_id": "HO-II-03",
+      "part": "II",
+      "type": "table",
+      "sqlite_targets": [
+        "bnbc:2020:p02:table:2.2.1:at:pdf-0008-line-0022-char-0000:source-row:006"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "BNBC jurisdiction in a city corporation without a development authority"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/dd/dd1f4e424d3ca41a2116ca0bbee6e7d9de2ba56fc293995c10413ab6a6e89e93.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p02:table:2.2.1:at:pdf-0008-line-0022-char-0000:source-row:006"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9693
+    },
+    {
+      "case_id": "HO-II-04",
+      "part": "II",
+      "type": "exact",
+      "sqlite_targets": [
+        "bnbc:2020:p02:chapter:2:clause:21:marker:10:pdf-0010-line-0036"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Work to keep accessible and uncovered until inspection approval"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/0b/0bc744c65e252764e552b1b11d248930c6d65bdba0d3ca9ac7b8d925e42fe2c6.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p02:chapter:2:clause:21:marker:10:pdf-0010-line-0036"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9940
+    },
+    {
+      "case_id": "HO-II-05",
+      "part": "II",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p02:chapter:2:clause:22:marker:5:pdf-0012-line-0024"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Board of Appeal authority and limits on waiving Code requirements"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/c4/c4c470f2a19b53a8b139e320e518583c5f74f00879c8ba5b47b014b6949d139d.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p02:chapter:2:clause:22:marker:5:pdf-0012-line-0024"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 10152
+    },
+    {
+      "case_id": "HO-II-06",
+      "part": "II",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p02:chapter:3:clause:3.1:marker:j:pdf-0014-line-0023"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Permit exception for matching pre-disaster re-erection"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/b8/b88b22356679260c7de5d8dc5040a3694c1e9f7a355e0a42e27e124638b14e0c.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p02:chapter:3:clause:3.1:marker:j:pdf-0014-line-0023"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 10064
+    },
+    {
+      "case_id": "HO-II-07",
+      "part": "II",
+      "type": "table",
+      "sqlite_targets": [
+        "bnbc:2020:p02:table:2.3.2:at:pdf-0017-line-0002-char-0000:disposal:4"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "BNBC occupancy certificate disposal period"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/fd/fdae3d785ff925ae5e30791427f9d27f7c4d621019ead0cf41580ab8f00a45fb.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p02:table:2.3.2:at:pdf-0017-line-0002-char-0000:disposal:4"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9926
+    },
+    {
+      "case_id": "HO-II-08",
+      "part": "II",
+      "type": "exact",
+      "sqlite_targets": [
+        "bnbc:2020:p02:chapter:3:clause:3.6.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Owner details on submitted drawings under BNBC Part II §3.6.2"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/27/2754c29c0c4ae4145632291ddad13d20c1ffe87b3c8f6dcbfc31eeccadf8405d.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p02:chapter:3:clause:3.6.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9664
+    },
+    {
+      "case_id": "HO-II-09",
+      "part": "II",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p02:chapter:3:clause:3.8.9"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Owner posting of design live loads on commercial and industrial floors"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/94/94e6d43e0f9324edd6316d8a39f122b1241196e23d8308d813aa152c46d94f85.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p02:chapter:3:clause:3.8.9"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5551
+    },
+    {
+      "case_id": "HO-II-10",
+      "part": "II",
+      "type": "procedure",
+      "sqlite_targets": [
+        "bnbc:2020:p02:chapter:3:clause:3.11.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Notice to the owner of an unsafe building"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/8a/8a6bcccba00a20b2eb6aa1e577ab83f2436a44138f9c54dbfb6fc69e5ade09e0.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p02:chapter:3:clause:3.11.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9697
+    },
+    {
+      "case_id": "HO-III-01",
+      "part": "III",
+      "type": "table",
+      "sqlite_targets": [
+        "bnbc:2020:p03:table:3.1.2:at:pdf-0015-line-0013-char-0000"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Construction types I-C and I-D in the non-combustible summary"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/fire-and-egress.md",
+        "governing/fire-and-egress-protection.md",
+        "records/43/433667a724dce977eacacd9b7977975d2ab238fa702c0dbc9f1235d84c914318.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p03:table:3.1.2:at:pdf-0015-line-0013-char-0000"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6058
+    },
+    {
+      "case_id": "HO-III-02",
+      "part": "III",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p03:chapter:1:clause:1.5.4.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Authority approval for a higher boundary wall"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/setbacks-and-overlays.md",
+        "records/af/aff57e281dff38c98cef9cab87c2e9c607e969dea83a79f74325c0cda4583cf9.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p03:chapter:1:clause:1.5.4.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6199
+    },
+    {
+      "case_id": "HO-III-03",
+      "part": "III",
+      "type": "exact",
+      "sqlite_targets": [
+        "bnbc:2020:p03:chapter:1:clause:1.8.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Minimum open space that must remain unpaved"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/setbacks-and-overlays.md",
+        "records/93/939aaf6a72a562ff751c721988c02c0b144866d771503f9f408da60e0ef1254f.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p03:chapter:1:clause:1.8.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6163
+    },
+    {
+      "case_id": "HO-III-04",
+      "part": "III",
+      "type": "figure",
+      "sqlite_targets": [
+        "bnbc:2020:p03:figure:3.1.3:at:pdf-0021-line-0007-char-0000"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "BNBC corner plot turning clearance and no-construction figure"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/setbacks-and-overlays.md",
+        "records/1d/1d26f077517261ba40f227548f743bfca1590903c445299c711b746688212091.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p03:figure:3.1.3:at:pdf-0021-line-0007-char-0000"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6478
+    },
+    {
+      "case_id": "HO-III-05",
+      "part": "III",
+      "type": "table",
+      "sqlite_targets": [
+        "bnbc:2020:p03:table:3.1.5:at:pdf-0022-line-0008-char-0000"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "BNBC rear and side open spaces by occupancy and plot"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/setbacks-and-overlays.md",
+        "records/72/7297dad154b2cc6709b80e6eba9e079786fc349fa714d0167b8b89951d4ccb45.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p03:table:3.1.5:at:pdf-0022-line-0008-char-0000"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 8100
+    },
+    {
+      "case_id": "HO-III-06",
+      "part": "III",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p03:chapter:1:clause:1.10.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Driveway slope and use as a walking ramp"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/accessibility.md",
+        "records/8c/8c3ceab0c591adea8cee8b02108d55f3b2ea15ea25d66c5c9cb6de5870c6a639.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p03:chapter:1:clause:1.10.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6158
+    },
+    {
+      "case_id": "HO-III-07",
+      "part": "III",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p03:chapter:1:clause:1.14.2.1:marker:a:pdf-0032-line-0008"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Reduced ceiling height over part of a habitable room"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/room-dimensions.md",
+        "records/f9/f9379b72f4c78983b8f6d7727c6b2fdbeeebab76d52dd69759d1f917a8cf138c.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p03:chapter:1:clause:1.14.2.1:marker:a:pdf-0032-line-0008"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5017
+    },
+    {
+      "case_id": "HO-III-08",
+      "part": "III",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p03:chapter:1:clause:1.15.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Tree distance from building foundations and superstructure"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/setbacks-and-overlays.md",
+        "records/11/11cb749d31b87a1048a85ba9bd61880b6a36c12e71f2d26a91bc0476c55d08b2.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p03:chapter:1:clause:1.15.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6241
+    },
+    {
+      "case_id": "HO-III-09",
+      "part": "III",
+      "type": "appendix",
+      "sqlite_targets": [
+        "bnbc:2020:p03:appendix:D:clause:D.9.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Structural strength of accessible handrails and grab bars"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/accessibility.md",
+        "records/1f/1fffee39dadf029376fe329a5f05200e85dea273960ed06f23c151bd4fdfed50.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p03:appendix:D:clause:D.9.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6108
+    },
+    {
+      "case_id": "HO-III-10",
+      "part": "III",
+      "type": "appendix",
+      "sqlite_targets": [
+        "bnbc:2020:p03:appendix:D:clause:D.14.2.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Accessible toilet water closet sidewall, rear and seat clearances"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/accessibility.md",
+        "records/a4/a405080eefed32044570b582b39999f6a9a5feb3a59d3c557fb311dd5aab3920.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p03:appendix:D:clause:D.14.2.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6323
+    },
+    {
+      "case_id": "HO-IV-01",
+      "part": "IV",
+      "type": "cross-reference",
+      "sqlite_targets": [
+        "bnbc:2020:p04:chapter:1:clause:1.3.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Fire protection factors for building height and area limits"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/fire-and-egress.md",
+        "governing/fire-and-egress-protection.md",
+        "records/91/91d171bf5b0b5e13f281904a120e05047bd6d2b76355e58f644c1c09a3ea2892.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p04:chapter:1:clause:1.3.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5653
+    },
+    {
+      "case_id": "HO-IV-02",
+      "part": "IV",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p04:chapter:2:clause:2.6:marker:b:pdf-0015-line-0012"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Smoke and heat vents required by exit access travel distance"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/fire-and-egress.md",
+        "governing/fire-and-egress-protection.md",
+        "records/c4/c4b848de3689bfdd523a05b1577c71d2df902c2bd36ecddcee5901c14404cf66.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p04:chapter:2:clause:2.6:marker:b:pdf-0015-line-0012"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6442
+    },
+    {
+      "case_id": "HO-IV-03",
+      "part": "IV",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p04:chapter:2:clause:2.11"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Fire lift capacity and emergency voice communication"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/fire-and-egress.md",
+        "governing/fire-and-egress-protection.md",
+        "records/71/71bbeb3477777965d24ecd93a5f6b66736de686f8810f667f8161a6075396d04.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p04:chapter:2:clause:2.11"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5876
+    },
+    {
+      "case_id": "HO-IV-04",
+      "part": "IV",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.5.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Design occupant load for egress when actual and tabulated counts differ"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/fire-and-egress.md",
+        "governing/fire-and-egress-loads.md",
+        "records/27/27343eab0c3ab68f9b31b9923e32f26bb7e553b50b06b230587f34b5881267a8.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.5.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5823
+    },
+    {
+      "case_id": "HO-IV-05",
+      "part": "IV",
+      "type": "table",
+      "sqlite_targets": [
+        "bnbc:2020:p04:table:4.3.1:at:pdf-0029-line-0016-char-0000"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Compare retail occupant-load factors across floor levels"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/fire-and-egress.md",
+        "governing/fire-and-egress-loads.md",
+        "records/aa/aa8f2cd3d3388ad887a2c7c6f595889ae5f398d8a61d80045290bf9a7c46b2ff.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p04:table:4.3.1:at:pdf-0029-line-0016-char-0000"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 7116
+    },
+    {
+      "case_id": "HO-IV-06",
+      "part": "IV",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.5.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Occupant load for fixed assembly seats or a continuous bench without arms"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/fire-and-egress.md",
+        "governing/fire-and-egress-loads.md",
+        "records/fe/fe0858698a1d156793845071ae7cca03dcfe14360c4baec63b5de350f43b0099.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.5.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5097
+    },
+    {
+      "case_id": "HO-IV-07",
+      "part": "IV",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.9.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Multiple exit doors when either room limit is exceeded"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/fire-and-egress.md",
+        "governing/fire-and-egress-exits.md",
+        "records/44/440f43f479a9b7673d381bcd52977a1c6c57d6cee7d961c594a57afb45d902c6.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.9.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6749
+    },
+    {
+      "case_id": "HO-IV-08",
+      "part": "IV",
+      "type": "definition",
+      "sqlite_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.10"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Measuring the clear width of a stairway when it varies"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/fire-and-egress.md",
+        "governing/fire-and-egress-stairs.md",
+        "records/7f/7fa6084da7481c890ebbbd5c7e75958eef9ada59b27db6e939c451477a475dc2.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.10"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6467
+    },
+    {
+      "case_id": "HO-IV-09",
+      "part": "IV",
+      "type": "exact",
+      "sqlite_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.13.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Dimensions of a smokeproof stair vestibule"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/fire-and-egress.md",
+        "governing/fire-and-egress-stairs.md",
+        "records/00/00f270054b9a0b89dcdc877ba55dad4349801c7d4c85c00ca537ece5b734d66c.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.13.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6836
+    },
+    {
+      "case_id": "HO-IV-10",
+      "part": "IV",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.13.5"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Closing action of doors in smokeproof stair enclosures and vestibules"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/fire-and-egress.md",
+        "governing/fire-and-egress-stairs.md",
+        "records/6d/6da29c9a1a08370ccd0f21fd5a1c4d663d58a0b64dc0bc48389da2f14a97adcb.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p04:chapter:3:clause:3.13.5"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6177
+    },
+    {
+      "case_id": "HO-V-01",
+      "part": "V",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.1.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Prior written approval for new or alternative materials"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-materials.md",
+        "records/13/137bab2bf3b9252810b29947da2123a8a0d5f183616f14e4f4cb2be360ded6b8.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.1.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6234
+    },
+    {
+      "case_id": "HO-V-02",
+      "part": "V",
+      "type": "exact",
+      "sqlite_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.2.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Separate masonry mortar and grout aggregate standards"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-materials.md",
+        "records/96/96a4985e3a35894923bdd8a4a35034e50235d54547c1d2bf304547adbe6679b1.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.2.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6169
+    },
+    {
+      "case_id": "HO-V-03",
+      "part": "V",
+      "type": "table",
+      "sqlite_targets": [
+        "bnbc:2020:p05:table:5.2.1:at:pdf-0012-line-0002-char-0000"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Ceramic tile mortar, setting bed and scratch coat compositions"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-materials.md",
+        "records/af/aff4fcf5f17971ccaf2e0df450b7861ac81d0f0182ebef452d614dfba09ed14b.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p05:table:5.2.1:at:pdf-0012-line-0002-char-0000"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 7331
+    },
+    {
+      "case_id": "HO-V-04",
+      "part": "V",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.2.10"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Water quality for masonry mortar and grout"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-materials.md",
+        "records/c7/c7526a9f9c5e97f6a77b8d17d54ec3be9395815484b9d87d583f143f7e5699ba.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.2.10"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6178
+    },
+    {
+      "case_id": "HO-V-05",
+      "part": "V",
+      "type": "cross-reference",
+      "sqlite_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.3.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Both governing parts for concrete materials and admixtures"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-materials.md",
+        "records/78/7849ba33bcc39f9fa2ea9ea6d388d47b289ec8dbcee1c42f83752c5b17386b42.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.3.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6174
+    },
+    {
+      "case_id": "HO-V-06",
+      "part": "V",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.3.2.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Exception to coarse concrete aggregate size limits"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-concrete-materials.md",
+        "records/b9/b9fd6c7038ec141b7480033e5b3616471c6d9b2d43e0cfe79446a296f63d2b80.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.3.2.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6635
+    },
+    {
+      "case_id": "HO-V-07",
+      "part": "V",
+      "type": "cross-reference",
+      "sqlite_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.4.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Cement and concrete standards for prestressed members"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-materials.md",
+        "records/1b/1b78d8d7f24a95fe90de16139f1a2eec72afedacc32c819101badc15a3d978b7.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.4.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6254
+    },
+    {
+      "case_id": "HO-V-08",
+      "part": "V",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.7.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Unsuitable exposures for industrial asphalt tile flooring"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-materials.md",
+        "records/c3/c38ee0ca49c62de640934bdda5f73d74a06dab2fca620724bc9a4ca876d2028f.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.7.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6172
+    },
+    {
+      "case_id": "HO-V-09",
+      "part": "V",
+      "type": "cross-reference",
+      "sqlite_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.9.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Structural timber properties and where to find joint design details"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-materials.md",
+        "records/05/05f80c3ab1280e74613e68bf8757e2f7c1d7f7ebfda5b9150d2bd19c392cd7ce.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.9.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 7378
+    },
+    {
+      "case_id": "HO-V-10",
+      "part": "V",
+      "type": "exact",
+      "sqlite_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.17"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "CGI roof and wall cladding standard"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-materials.md",
+        "records/c7/c7f7c1c12cf266d0ab189edae7b57fe660058ea7e9f6be4b88ccc39eeafd155d.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p05:chapter:2:clause:2.17"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6164
+    },
+    {
+      "case_id": "HO-VI-01",
+      "part": "VI",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p06:chapter:1:clause:1.2.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Impact and fatigue in general building design loads"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-loads.md",
+        "governing/structure-loads-topics-floor-and-dead-loads.md",
+        "records/bc/bc6f23ea873c5c999d5a8e99586f83caf2c417f238301260064d1c3b62f350bc.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p06:chapter:1:clause:1.2.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 8832
+    },
+    {
+      "case_id": "HO-VI-02",
+      "part": "VI",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p06:chapter:1:clause:1.4.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Full live loads on floor slabs and decks and reduced loads on supporting members"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-loads.md",
+        "governing/structure-loads-topics-floor-and-dead-loads.md",
+        "records/f1/f1b81fdc404407e17182690b01854e3e9e75ba7f8d64f0b898b171b8aedf6ca7.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p06:chapter:1:clause:1.4.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 10255
+    },
+    {
+      "case_id": "HO-VI-03",
+      "part": "VI",
+      "type": "definition",
+      "sqlite_targets": [
+        "bnbc:2020:p06:chapter:2:clause:2.2.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Fixed building service equipment included in dead load"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-loads.md",
+        "governing/structure-loads-topics-floor-and-dead-loads.md",
+        "records/21/21ca71691349e4df8d9e7b6bc5e439d540847ff4d982914933470add655ddc81.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p06:chapter:2:clause:2.2.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 8884
+    },
+    {
+      "case_id": "HO-VI-04",
+      "part": "VI",
+      "type": "cross-reference",
+      "sqlite_targets": [
+        "bnbc:2020:p06:chapter:2:clause:2.5.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "BNBC location of earthquake ground motion procedures"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-seismic.md",
+        "governing/structure-seismic-topics-ground-motion.md",
+        "records/e5/e59cdd36189717d70a4b9852783ab86a82e5e7371d24f435cad6e9ffe3d60c3b.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p06:chapter:2:clause:2.5.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 7362
+    },
+    {
+      "case_id": "HO-VI-05",
+      "part": "VI",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p06:chapter:3:clause:3.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Bearing stress, settlement and design limits within the foundation chapter scope"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/foundations-shallow.md",
+        "records/ed/edb1de78f6aa4694179fdb27fd0f2f9cc0beb0142220ba2f5de3b331e1fa7a11.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p06:chapter:3:clause:3.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 4332
+    },
+    {
+      "case_id": "HO-VI-06",
+      "part": "VI",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p06:chapter:3:clause:3.4.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Subsurface survey for buried utilities and topography"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/foundations-shallow.md",
+        "records/43/4320f82365d08323a97e6e8db85833d967af3de51752b1cc66c8dfae3773d2d2.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p06:chapter:3:clause:3.4.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 4280
+    },
+    {
+      "case_id": "HO-VI-07",
+      "part": "VI",
+      "type": "exact",
+      "sqlite_targets": [
+        "bnbc:2020:p06:chapter:4:clause:4.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Scope of bamboo in structural, nonstructural and temporary works"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-bamboo.md",
+        "records/20/20084c2796fdc32affe01c05b50f0a781f86c82a48d2c83cd419251c4bdcc9c9.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p06:chapter:4:clause:4.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 8190
+    },
+    {
+      "case_id": "HO-VI-08",
+      "part": "VI",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p06:chapter:5:clause:5.5.1.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Sea-water and brackish-water concrete exposure"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-concrete-materials.md",
+        "records/a2/a2895c554627be22cb823d3625c5613e0cbd9c1e063ff50c5b24c0ab00c47fa7.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p06:chapter:5:clause:5.5.1.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6953
+    },
+    {
+      "case_id": "HO-VI-09",
+      "part": "VI",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p06:chapter:5:clause:5.10.4"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Retempered concrete and remixing after initial set"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-concrete-materials.md",
+        "records/0f/0f1a84485efed0ac18870cf1b5e40925b43a1f1ab47b14aec268e6d068dede8e.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p06:chapter:5:clause:5.10.4"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6519
+    },
+    {
+      "case_id": "HO-VI-10",
+      "part": "VI",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p06:chapter:6:clause:6.6.5.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Eligibility for empirical design of solid rectangular concrete walls"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-concrete.md",
+        "governing/structure-concrete-topics-members.md",
+        "records/1a/1afd7a36ebdd54c90f68a6c842746cac4ac640390d52596360355363c4d24976.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p06:chapter:6:clause:6.6.5.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 8274
+    },
+    {
+      "case_id": "HO-VII-01",
+      "part": "VII",
+      "type": "procedure",
+      "sqlite_targets": [
+        "bnbc:2020:p07:chapter:1:clause:1.4.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Prior approval for temporary construction affecting rights-of-way or utilities"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/b3/b33e6b3c9fb2333cd9e45f28f01c4799788801a29d226c1c2c748fd0b0ce365b.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p07:chapter:1:clause:1.4.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5553
+    },
+    {
+      "case_id": "HO-VII-02",
+      "part": "VII",
+      "type": "cross-reference",
+      "sqlite_targets": [
+        "bnbc:2020:p07:chapter:1:clause:1.5.4"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Structural design chapter referenced for construction using bamboo"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/structure.md",
+        "governing/structure-bamboo.md",
+        "records/a4/a44bf3e0b4b3c752ef48c1cb2f7eaf970955eee56f98ebf2cd8822d40cab172e.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p07:chapter:1:clause:1.5.4"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 8776
+    },
+    {
+      "case_id": "HO-VII-03",
+      "part": "VII",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p07:chapter:1:clause:1.7.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Construction protection for the public and adjoining property"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/ba/ba839a8f9886396f4ee9264e81d1dd3f278f76dec21bde33888c7fe00b4544ab.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p07:chapter:1:clause:1.7.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5540
+    },
+    {
+      "case_id": "HO-VII-04",
+      "part": "VII",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p07:chapter:1:clause:1.8"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Environmental protection during construction and operation"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/8d/8d0f93d5ac24dc1ade3f1af1cb5b6858c7c91fbf75e5c270f7b8c4f0a4ab7a38.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p07:chapter:1:clause:1.8"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5537
+    },
+    {
+      "case_id": "HO-VII-05",
+      "part": "VII",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p07:chapter:2:clause:2.1.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Combustible material stack height and stability during firefighting"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/6c/6c8046848f917c9dc5d3775a953de25c5eaa99fda2cb64bbcc4b3a160cbb7035.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p07:chapter:2:clause:2.1.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5563
+    },
+    {
+      "case_id": "HO-VII-06",
+      "part": "VII",
+      "type": "cross-reference",
+      "sqlite_targets": [
+        "bnbc:2020:p07:chapter:3:clause:3.3.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "How construction excavation safety relates to structural excavation rules"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/4b/4b15e58c577ac428c2811261f3c18682db018d88a6a510f4642cc58feec20595.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p07:chapter:3:clause:3.3.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6087
+    },
+    {
+      "case_id": "HO-VII-07",
+      "part": "VII",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p07:chapter:3:clause:3.6.6"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Temporary safety platforms under steel and precast erection"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/21/215ca00abab5294e4721e770032cb77cc1dac7b8b008c278714bfa9da83a4466.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p07:chapter:3:clause:3.6.6"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5454
+    },
+    {
+      "case_id": "HO-VII-08",
+      "part": "VII",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p07:chapter:3:clause:3.7.4"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "On-site routing for concrete delivery trucks"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/9a/9a7ab0f23c01b26565421c285cbbaa8b25d1c5b95b5597cd301794bd2776b3d2.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p07:chapter:3:clause:3.7.4"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5419
+    },
+    {
+      "case_id": "HO-VII-09",
+      "part": "VII",
+      "type": "procedure",
+      "sqlite_targets": [
+        "bnbc:2020:p07:chapter:4:clause:4.1.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Buildings and surrounding structures in a pre-demolition survey"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/e6/e61b05025b807af0360052b97a59dfb037cb4a6b994c045a5678e4719f8e2633.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p07:chapter:4:clause:4.1.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5562
+    },
+    {
+      "case_id": "HO-VII-10",
+      "part": "VII",
+      "type": "definition",
+      "sqlite_targets": [
+        "bnbc:2020:p07:chapter:5:clause:5.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Maintenance management in BNBC Part VII construction practices"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "records/bd/bd90bfab257801ba2f5e60e06e4e2da44303f5d1f0993814a8bb130bf30c8ee9.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p07:chapter:5:clause:5.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5969
+    },
+    {
+      "case_id": "HO-VIII-01",
+      "part": "VIII",
+      "type": "table",
+      "sqlite_targets": [
+        "bnbc:2020:p08:table:8.1.15:at:pdf-0038-line-0007-char-0000"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Symbols for electrical drawings and when a designer may modify them"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/building-services.md",
+        "governing/building-services-power.md",
+        "records/03/0386a9bc69f2080c5f99102ac0828e893154602e70aa0d552943b24b81e080d3.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p08:table:8.1.15:at:pdf-0038-line-0007-char-0000"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9546
+    },
+    {
+      "case_id": "HO-VIII-02",
+      "part": "VIII",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p08:chapter:1:clause:1.3.9.2:marker:c:pdf-0065-line-0002"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Flexible copper cords, fixed wiring and mechanical protection"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/building-services.md",
+        "governing/building-services-power.md",
+        "records/4d/4d4395f8a00dfb13cb14cb2710b8f7fa757e00184b33e17076a8734c652d8df1.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p08:chapter:1:clause:1.3.9.2:marker:c:pdf-0065-line-0002"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6647
+    },
+    {
+      "case_id": "HO-VIII-03",
+      "part": "VIII",
+      "type": "ambiguous",
+      "sqlite_targets": [
+        "bnbc:2020:p08:chapter:1:clause:1.3.16",
+        "bnbc:2020:p08:chapter:1:clause:1.3.17"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Choose the applicable temporary electrical supply provision"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/building-services.md",
+        "governing/building-services-power.md",
+        "records/60/6009b4a28fb3b3c66225b2977a0921858de94f108d36ea170cbaced217878fa3.json",
+        "records/87/8701171122be81980c3e74de192566f7068661a4d7cd1276940670b17e5e0e45.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p08:chapter:1:clause:1.3.16",
+        "bnbc:2020:p08:chapter:1:clause:1.3.17"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9701
+    },
+    {
+      "case_id": "HO-VIII-04",
+      "part": "VIII",
+      "type": "exact",
+      "sqlite_targets": [
+        "bnbc:2020:p08:chapter:3:clause:3.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Building acoustics scope inside and outside buildings"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/building-services.md",
+        "governing/building-services-ventilation.md",
+        "records/92/92f611e64eacb3320dd6d6453b5cecd9bea89845c7c8a3eff444e5c5865af5e5.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p08:chapter:3:clause:3.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5045
+    },
+    {
+      "case_id": "HO-VIII-05",
+      "part": "VIII",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p08:chapter:4:clause:4.1.2.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "New-equipment provisions for replacement lifts, escalators and moving walks"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/building-services.md",
+        "governing/building-services-lifts.md",
+        "records/7f/7f46a7a1a6f9d0d5b32e403a541f8fb0f2bdbd613de4ff500c718239912750c1.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p08:chapter:4:clause:4.1.2.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 4476
+    },
+    {
+      "case_id": "HO-VIII-06",
+      "part": "VIII",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p08:chapter:4:clause:4.6.2.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Escalator idle speed reduction and shutdown intervals"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/building-services.md",
+        "governing/building-services-lifts.md",
+        "records/7e/7e7e4533f156e5b0b861af3aeb24711b1e5738173f724f2ae86de453115d489f.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p08:chapter:4:clause:4.6.2.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 4511
+    },
+    {
+      "case_id": "HO-VIII-07",
+      "part": "VIII",
+      "type": "procedure",
+      "sqlite_targets": [
+        "bnbc:2020:p08:chapter:4:clause:4.7.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Inspection and certification before a lift, escalator or moving walk enters service"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/building-services.md",
+        "governing/building-services-lifts.md",
+        "records/70/70cb63ad9bacc9da8185fbc26c9bca7d706fe82a4bab965396b52cfcb4076338.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p08:chapter:4:clause:4.7.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 4503
+    },
+    {
+      "case_id": "HO-VIII-08",
+      "part": "VIII",
+      "type": "table",
+      "sqlite_targets": [
+        "bnbc:2020:p08:table:8.5.1(b):at:pdf-0312-line-0002-char-0000:source-row:001"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Restricted domestic water for a middle-income dwelling with a garden"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/building-services.md",
+        "governing/building-services-water.md",
+        "records/b7/b78ea163810a660414f0667bdd9cd08b9b61995383cdb5be37181b34b31fffe9.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p08:table:8.5.1(b):at:pdf-0312-line-0002-char-0000:source-row:001"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5310
+    },
+    {
+      "case_id": "HO-VIII-09",
+      "part": "VIII",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p08:chapter:5:clause:5.9.1.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Hourly water demand and pumping data for equalizing tank storage"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/building-services.md",
+        "governing/building-services-water.md",
+        "records/17/17fcc5e8e849fefaf580d099daf97ec8f32ff2d1e1c9719a44181d71dd1e66d7.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p08:chapter:5:clause:5.9.1.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5396
+    },
+    {
+      "case_id": "HO-VIII-10",
+      "part": "VIII",
+      "type": "definition",
+      "sqlite_targets": [
+        "bnbc:2020:p08:chapter:6:clause:6.3:definition:building-sewer:pdf-0347-line-0002"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Building sewer start and points of discharge"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/building-services.md",
+        "governing/building-services-plumbing.md",
+        "records/0b/0b0c4921780be9bf757fbbefeb64a33e4054af489e1736f594bc962cbb2cadb5.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p08:chapter:6:clause:6.3:definition:building-sewer:pdf-0347-line-0002"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 7870
+    },
+    {
+      "case_id": "HO-IX-01",
+      "part": "IX",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Part IX scope for buildings officially classified for historic or architectural value"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "governing/existing-buildings-conservation.md",
+        "records/2d/2d60e79bd5cb735688902e983668185658b786d0a07dd01d1903f2affe6733ca.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 11390
+    },
+    {
+      "case_id": "HO-IX-02",
+      "part": "IX",
+      "type": "ambiguous",
+      "sqlite_targets": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.3.2",
+        "bnbc:2020:p09:chapter:1:clause:1.2.3.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Partial change of occupancy and fire separation in an existing building"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "records/49/4904165515657e8941b21f949cd5b214b0e6a31cbe3cf0097d0ee9c74b252572.json",
+        "records/cf/cf2bba97893e2df296b8689de280a46cae412b7840b89b8f400b1d7ca91cf180.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.3.2",
+        "bnbc:2020:p09:chapter:1:clause:1.2.3.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9298
+    },
+    {
+      "case_id": "HO-IX-03",
+      "part": "IX",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.4.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Permission and new-construction rules for an addition to an existing building"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "records/99/9933c31e24736e7efa5b4fba961bf35232110829056e3d5d7079f72320adf7db.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.4.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6108
+    },
+    {
+      "case_id": "HO-IX-04",
+      "part": "IX",
+      "type": "procedure",
+      "sqlite_targets": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.6.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Utility service clearance before issuing a demolition permit"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/permits-and-approvals.md",
+        "records/e3/e3277dbc90f13955c0cec3ea6bae8400d4b11dcac621eb7fa3f66a1c6485361c.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p09:chapter:1:clause:1.2.6.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9794
+    },
+    {
+      "case_id": "HO-IX-05",
+      "part": "IX",
+      "type": "cross-reference",
+      "sqlite_targets": [
+        "bnbc:2020:p09:chapter:1:clause:1.3.2.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Structural analysis responsibility and loads for existing-building alterations"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "records/39/3911f7351c8291dc47ef50ef492c3a0dd85fafe5c75b4ffc33c226874f1d502b.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p09:chapter:1:clause:1.3.2.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6165
+    },
+    {
+      "case_id": "HO-IX-06",
+      "part": "IX",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p09:chapter:2:clause:2.1.2.4"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Duct and piping penetrations of an existing-building fire compartment wall"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "governing/existing-buildings-safety-and-upgrades.md",
+        "records/54/54f84446875fcedf04a00f24abec79e593e271ac7af22b000c5dd846890c8ff5.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p09:chapter:2:clause:2.1.2.4"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9529
+    },
+    {
+      "case_id": "HO-IX-07",
+      "part": "IX",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p09:chapter:2:clause:2.3.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Authority sustainability measures without alterations to an existing building"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "governing/existing-buildings-safety-and-upgrades.md",
+        "records/36/36ef1fe7173d34f07c7f5338dc1039c2ba6b482d3fa2483afdecff1ebbe94445.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p09:chapter:2:clause:2.3.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 9327
+    },
+    {
+      "case_id": "HO-IX-08",
+      "part": "IX",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p09:chapter:3:clause:3.6"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Reversibility and evidence access in heritage conservation"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "governing/existing-buildings-conservation.md",
+        "records/0b/0b20ded707db7a4de42c7dd105c1daf1489f00d45f356e97c58d631e8fa52745.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p09:chapter:3:clause:3.6"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 11169
+    },
+    {
+      "case_id": "HO-IX-09",
+      "part": "IX",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p09:chapter:3:clause:3.7.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Minimum building age for architectural-value identification"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "governing/existing-buildings-conservation.md",
+        "records/91/917825e7cb47de8ca3bcc8c4eebeeb17c4ab0eba136bc2571720313b8504a301.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p09:chapter:3:clause:3.7.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 11692
+    },
+    {
+      "case_id": "HO-IX-10",
+      "part": "IX",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p09:chapter:3:clause:3.8.3.2"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Retaining original architectural elements during conservation"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/existing-buildings.md",
+        "governing/existing-buildings-conservation.md",
+        "records/3a/3a30764d2d584550941b1deeb6e87647f98007c4b302d01352b3bc41a1ca76a3.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p09:chapter:3:clause:3.8.3.2"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 11243
+    },
+    {
+      "case_id": "HO-X-01",
+      "part": "X",
+      "type": "out-of-scope",
+      "sqlite_targets": [
+        "bnbc:2020:p10:chapter:1:clause:1.1.1"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Scope of official traffic signs on roads and highways"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/parking-and-roads.md",
+        "records/f8/f85bd4ad3023273b70b6573f3595718a19ee56170e95bca61320a19404a376e2.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p10:chapter:1:clause:1.1.1"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 4778
+    },
+    {
+      "case_id": "HO-X-02",
+      "part": "X",
+      "type": "definition",
+      "sqlite_targets": [
+        "bnbc:2020:p10:chapter:1:clause:1.3:definition:electric-sign:pdf-0005-line-0009"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Electric signs and the external-light exclusion"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/ce/ce1cceede0c5d0eaf9822a1fd55be8463630bc419b638f6d992d27042b20fd3b.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p10:chapter:1:clause:1.3:definition:electric-sign:pdf-0005-line-0009"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5447
+    },
+    {
+      "case_id": "HO-X-03",
+      "part": "X",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p10:chapter:1:clause:1.4.2:marker:a:pdf-0006-line-0013"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Painted or printed sign copy change and the electric-sign exception"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/64/64c02e2f818eb8e1a5183eea3e83680702bddb002497e393e44f5697cb5f6ec7.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p10:chapter:1:clause:1.4.2:marker:a:pdf-0006-line-0013"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 6487
+    },
+    {
+      "case_id": "HO-X-04",
+      "part": "X",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p10:chapter:1:clause:1.4.4:marker:c:pdf-0009-line-0008"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Sign permit initial duration and renewal conditions"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/50/505e4484f09c1ba15ead8eac487197422f03dc1eb014dc9a82e442ad056290b6.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p10:chapter:1:clause:1.4.4:marker:c:pdf-0009-line-0008"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5758
+    },
+    {
+      "case_id": "HO-X-05",
+      "part": "X",
+      "type": "exception",
+      "sqlite_targets": [
+        "bnbc:2020:p10:chapter:1:clause:1.4.7"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Grace period for signs already installed at promulgation"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/48/4858d63709bf2c212ff0e098ea589e0c706d674b2e7f25b0f2f4549e780b9fb4.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p10:chapter:1:clause:1.4.7"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5412
+    },
+    {
+      "case_id": "HO-X-06",
+      "part": "X",
+      "type": "table",
+      "sqlite_targets": [
+        "bnbc:2020:p10:table:10.1.2:at:pdf-0015-line-0010-char-0000"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Projection of signs over a public alley by height above finished grade"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/5a/5ac181de2893d5895e01eade3ee73bf419290c2a55920ff335428bd895cfc03d.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p10:table:10.1.2:at:pdf-0015-line-0010-char-0000"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5821
+    },
+    {
+      "case_id": "HO-X-07",
+      "part": "X",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p10:chapter:2:clause:2.2.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Sign anchorage uplift and unbraced-parapet condition"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/f3/f3e0e76440469dae6cfe5b5f0ea3e032248d8a9f54b4f3b76877524e9d86af8c.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p10:chapter:2:clause:2.2.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5446
+    },
+    {
+      "case_id": "HO-X-08",
+      "part": "X",
+      "type": "cross-reference",
+      "sqlite_targets": [
+        "bnbc:2020:p10:chapter:2:clause:2.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Outdoor sign glass thickness, panel size and glazing requirements"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/31/31f49d907567de729a550ddff6f6582336f46bc872c232f83d190c9bb562eaaa.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p10:chapter:2:clause:2.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5648
+    },
+    {
+      "case_id": "HO-X-09",
+      "part": "X",
+      "type": "exact",
+      "sqlite_targets": [
+        "bnbc:2020:p10:chapter:3:clause:3.2.4"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Ground sign clearance, open lattice and entrance or exit obstruction"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/3e/3e72d76a482838b6d079e1dd5fb824594cd81ce2cbe8ea354ce96e608ca739ea.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p10:chapter:3:clause:3.2.4"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5482
+    },
+    {
+      "case_id": "HO-X-10",
+      "part": "X",
+      "type": "rule",
+      "sqlite_targets": [
+        "bnbc:2020:p10:chapter:3:clause:3.6.3"
+      ],
+      "result": "same_targets",
+      "routes": [
+        "Hanging balcony sign size limits"
+      ],
+      "files": [
+        "MAP.md",
+        "governing/other.md",
+        "records/e9/e90419b6b5f7cd70df1d78a63e323b47d2d0e98c1a10bb92174f0a20a71f6057.json"
+      ],
+      "file_targets": [
+        "bnbc:2020:p10:chapter:3:clause:3.6.3"
+      ],
+      "missing_links": [],
+      "file_printed_locators": [
+        true
+      ],
+      "file_tokens": 5458
+    }
+  ]
+}

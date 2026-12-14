@@ -1,0 +1,86 @@
+{
+  "manifest_sha256": "e8b2e5005005dd5419d4d17e0aa1c0be359ca0ea2dfdfbb1c2b68919db1d6661",
+  "baseline_manifest_sha256": "0f12ff6f4b0c34706b05dfa075a024c3c2a5abf8b37e3a6048b709fbcde1d03a",
+  "records": 31034,
+  "unchanged_content_files": 19745,
+  "changed_record_ids": [
+    "dap:2022-2035:v1:table-page-locator:1.2:pdf-0052",
+    "dap:2022-2035:v1:table-page-locator:1.4:pdf-0054",
+    "dap:2022-2035:v1:table-page-locator:8.1:pdf-0453"
+  ],
+  "sole_changed_input": "dap-records.jsonl",
+  "focused_lookup_replay": [
+    {
+      "id": "dap:2022-2035:v1:table-page-locator:1.2:pdf-0052",
+      "citation": "DAP 2022–2035, Volume 1, Table 1.2, PDF 52",
+      "pointer": "ids/dap-v1/table/1.2.md",
+      "linked_pdf_pages": [
+        52
+      ],
+      "availability": "source_bound_table_transcription",
+      "verified_only": "review_required"
+    },
+    {
+      "id": "dap:2022-2035:v1:table-page-locator:1.4:pdf-0054",
+      "citation": "DAP 2022–2035, Volume 1, Table 1.4, PDF 54",
+      "pointer": "ids/dap-v1/table/1.4.md",
+      "linked_pdf_pages": [
+        54
+      ],
+      "availability": "source_bound_table_transcription",
+      "verified_only": "review_required"
+    },
+    {
+      "id": "dap:2022-2035:v1:table-page-locator:8.1:pdf-0453",
+      "citation": "DAP 2022–2035, Volume 1, Table 8.1, PDF 453–456",
+      "pointer": "ids/dap-v1/table/8.1.md",
+      "linked_pdf_pages": [
+        453,
+        454,
+        455,
+        456
+      ],
+      "availability": "source_page_required",
+      "verified_only": "review_required"
+    }
+  ],
+  "pilot_passed": true,
+  "pilot_totals": [
+    {
+      "route": "sqlite",
+      "case": "stack",
+      "tokens": 670,
+      "record_id": "bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039"
+    },
+    {
+      "route": "sqlite",
+      "case": "setback",
+      "tokens": 739,
+      "record_id": "dap:2022-2035:v1:3.6.2.1"
+    },
+    {
+      "route": "sqlite",
+      "case": "library",
+      "tokens": 3036,
+      "record_id": "bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039"
+    },
+    {
+      "route": "topics",
+      "case": "stack",
+      "tokens": 2043,
+      "record_id": "bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039"
+    },
+    {
+      "route": "topics",
+      "case": "setback",
+      "tokens": 2051,
+      "record_id": "dap:2022-2035:v1:3.6.2.1"
+    },
+    {
+      "route": "topics",
+      "case": "library",
+      "tokens": 4122,
+      "record_id": "bnbc:2020:p06:table:6.2.3:at:pdf-0066-line-0030-char-0000:row:r039"
+    }
+  ]
+}
