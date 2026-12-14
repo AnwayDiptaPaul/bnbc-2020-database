@@ -1,5 +1,22 @@
 # BNBC 2020 — AI-Ready Knowledge Base
 
+## Current lookup build
+
+[Download candidate 284](https://github.com/AnwayDiptaPaul/bnbc-2020-database/releases/tag/candidate-284) for offline lookup of 31,034 cited records across BNBC 2020 and 19 registered first-release sources. The ZIP includes SQLite, the file-only lookup, original sources, and a separate checksum receipt on the release page.
+
+After extracting the ZIP, open its `MAP.md` for file-only lookup, or run these commands inside the extracted directory with Python 3.12:
+
+```sh
+python -B -E -S -X utf8 -m bnbc_pipeline.corpus_lookup status . --verify
+python -B -E -S -X utf8 -m bnbc_pipeline.corpus_lookup find . "Which live-load row covers library stack rooms?"
+python -B -E -S -X utf8 -m bnbc_pipeline.corpus_lookup find . "DAP Volume 1 Table 1.4" --exact
+```
+
+Across three scripted pilots, SQLite averaged 1,482 tokens and file-only lookup averaged 2,739 tokens through sufficient cited evidence, a 46% reduction for SQLite. Savings against conventional page-based RAG remain unmeasured.
+
+This pre-release is for source discovery. Independent content review remains open. Check the original evidence and its applicability before relying on it in engineering decisions.
+
+
 > **A structured, clause-level knowledge base of the Bangladesh National Building Code (BNBC) 2020, designed for engineers, researchers, developers, and AI/RAG systems.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
